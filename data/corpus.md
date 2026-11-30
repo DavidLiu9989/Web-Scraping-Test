@@ -1,7 +1,7 @@
 # Data Center & Cloud Services Regulatory Corpus
 
-Generated: 2026-11-26T15:54:24Z  
-Articles: 1538  
+Generated: 2026-11-30T17:40:12Z  
+Articles: 1540  
 Scope: regulatory requirements for security & resilience and sustainability of data centers and cloud services, worldwide.
 
 Each item carries structured metadata (jurisdiction, topics, document stage, date, source) so an LLM can compare this corpus against other policy documents.
@@ -16350,7 +16350,30 @@ Roundtable #37: Ground Truth: AI Data Centers and the Environmental Cost of Fede
 UAE government AI drive raises focus on sovereign cloud security Khaleej Times
 
 
-## United Kingdom (29 items)
+## United Kingdom (30 items)
+
+### UK government declines to hold public consultation on AI data centers after petition
+
+- **Jurisdictions:** United Kingdom
+- **Topics:** sustainability
+- **Document stage:** consultation
+- **Published:** 2026-11-30T10:51:14Z
+- **Source:** www.datacenterdynamics.com — https://www.datacenterdynamics.com/en/news/uk-government-declines-to-hold-public-consultation-on-ai-data-centers-after-petition/
+
+Claims Data Centre Covenant and other measures are enough
+
+<details><summary>Full text</summary>
+
+The UK government said that it does not need to hold a public consultation on the further development of AI data centers.
+A Parliament petition gained 44,000 signatures, above the 10,000 threshold requiring a government response.
+Created by Protect the Wild founder Robert Pownall, the petition called for a "UK-wide public consultation on the environmental impacts of AI data centers, including whether further expansion should be restricted, paused, or halted."
+In response, the Department for Business, Innovation, Science and Trade said that the country "must take control of how data centers are developed in the UK and ensure they are built in the British interest and work for the communities that host them."
+It pointed to the Data Centre Covenant, "a series of tests all data centers are encouraged to meet, and that the most strategic data centers must meet to receive additional government support."
+The non-binding covenant will see companies invest in local communities, create jobs, and protect water supplies, in return for priority grid connections and permission to build new on-site power generation while they wait.
+For larger projects, data centers can apply through the Nationally Significant Infrastructure Projects scheme. The impacts of such projects are set to be evaluated under the Data Centre National Policy Statement framework.
+The draft National Policy Statement is currently open for consultation until 8 January 2027, with the government noting that citizens can provide feedback there.
+
+</details>
 
 ### New EU cloud sovereignty laws could lock British firms out of public contracts - IT Pro
 
@@ -16737,7 +16760,29 @@ Government and Defense Data Center Asset Management Market to Reach $549.46 Bill
 Q&A: Why data centre cybersecurity can’t wait for new UK legislation Intelligent CISO
 
 
-## United States (131 items)
+## United States (132 items)
+
+### EIA opens consultation on mandatory data center energy reporting in US market
+
+- **Jurisdictions:** United States
+- **Topics:** sustainability
+- **Document stage:** consultation
+- **Published:** 2026-11-30T12:50:34Z
+- **Source:** www.datacenterdynamics.com — https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/
+
+Would apply to data centers with a capacity of 1MW or more
+
+<details><summary>Full text</summary>
+
+The US Energy Information Administration (EIA) has commenced a public consultation on the adoption of mandatory annual energy reporting for data centers with a capacity of 1MW or above.
+The EIA said that it will begin collecting information in 2027, with public comments accepted until 26 January 2027.
+According to the EIA, the proposed survey would create a dedicated reporting mechanism measuring the energy requirements of data centers within the US market. The EIA said current sources do not provide the information required about the sector's energy use and operating characteristics.
+As part of the survey, companies would be tasked with identifying the data centers they operate and subsequently submitting information for each facility that meets the 1MW capacity threshold. The EIA said that the survey would cover a large range of facilities, including large-scale hyperscale, colocation, and smaller Edge sites. It would also cover cryptocurrency mining operations.
+Under the rules, multi-building data center campuses are likely to be considered a single facility, where they share power and cooling infrastructure.
+The EIA said that it anticipates that around 1,400 respondents would participate annually, with the estimated annual costs of the survey at around $1.16 million. Responses would remain confidential, with the administration expected to publish aggregated statistics.
+The move comes as data center capacity across the US reaches record levels. Most recently, projections from BloombergNEF show US data center capacity increasing to 118GW by 2030, up 52 percent from earlier estimates.
+
+</details>
 
 ### SpainDC solicitará la suspensión cautelar del Real Decreto sobre los centros de datos - Cadena de Suministro
 
