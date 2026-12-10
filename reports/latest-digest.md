@@ -1,213 +1,231 @@
 # Data Center & Cloud Regulatory Digest
 
-Generated: 2026-12-07T17:41:15Z  
-Covers: run #25 (2026-12-07T17:41:14Z), since previous scrape (2026-12-04T06:27:49Z)  
-New relevant items: **55**
+Generated: 2026-12-10T21:30:39Z  
+Covers: run #26 (2026-12-10T21:30:37Z), since previous scrape (2026-12-07T17:41:14Z)  
+New relevant items: **59**
 
 ## At a glance
 
 | Dimension | Breakdown |
 |---|---|
-| Jurisdictions | Unattributed (39), Spain (8), United States (4), Thailand (2), Ireland (1), Norway (1), India (1), Vietnam (1) |
-| Topics | sustainability (35), general (19), security-resilience (2) |
-| Document stage | news (45), enacted (7), guidance (3) |
+| Jurisdictions | Unattributed (41), Spain (6), United States (5), India (2), Ireland (2), United Kingdom (1), European Union (1), United Arab Emirates (1), Vietnam (1), Italy (1) |
+| Topics | sustainability (41), general (17), security-resilience (1) |
+| Document stage | news (45), draft (6), enacted (4), consultation (2), guidance (2) |
 
 ## New developments
 
 ### Unattributed
 
-- **Dade County Commissioners Extend Data Center Moratorium, Approve Credit Card Ordinance and Review County Projects - Discover Dade** (news; sustainability) — Discover Dade, 2026-12-07T02:25:46Z  
-  https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNVlGYk11U0xpeWgteTVWd2RyT1pKbHkxT3dPZ0hObHgtZEZEajI1Y0tMNnNTVExuRFBtMTZSME1jbmR6QlE1Y0QxSmp4eUNDUEZTWkNUbEFwcDllMHIweUk4OFBPYm5iYllQNTNncjRKXzMwQzNmQ09iMUtUc3kxajJmVmJQRUZ5aVV6MHYtQzkzQmU2OXdtSjJzdERFWThHSElfYTYwN0g5YktZbGdjeUpPNjE2R3NadEFjQW1IY0otdmJ4VHM4dXVBUkxPWnEwSTJqLWgzLWRIU1lKYW9MSUt3?oc=5
-  > Dade County Commissioners Extend Data Center Moratorium, Approve Credit Card Ordinance and Review County Projects Discover Dade
-- **Houghton Regis Data Centre Faces Legal Challenge Over Carbon Emissions and Environmental Impact - Construction Review** (news; sustainability) — Construction Review, 2026-12-07T04:06:17Z  
-  https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ3FyVUQ2cHdMNzRrOXRGNGFEdzZnbDVMTkNycER4aHJ4V1hFbDV4clFWN1RmZE1zenZFRG1RVHlJd0xzRThCVGNuN0gyR09uT0NnWC1TeTJBYk56QWNzTnk3bmZhZ0NKVTV2blFrT1FwejRuSm5WWVh1eTNmYU93TGxpOGxBa2hrOHNoalFyMnlyUTl0Qmw2U3gybHZCSHJlVG56ZDRuRVZub3dkYVVUWGh5cVdlcFlTR25fYjloR29BWnhxYjZjSkFqMm5zUQ?oc=5
-  > Houghton Regis Data Centre Faces Legal Challenge Over Carbon Emissions and Environmental Impact Construction Review
-- **City Council to weigh separate data center regulations from environmental, planning commissions - Southernminn.com** (news; sustainability) — Southernminn.com, 2026-11-14T08:00:00Z  
-  https://news.google.com/rss/articles/CBMipgJBVV95cUxQVWI5UFhIZ2RLaTktZDdpOWZDMExidTR0QjgtbmR4am5sSHhiWkc5NGJUZnVaY1UxNDYzNXhoQXBrQ2NENzc5N1dTTWJ4ZFJzZW1hYjVPMFVva19VRG1jWnFyTTQxVjl0NEVtUGlkTHRhZ3dhbHBYNF9odlF3YVVIdmVRTGNfcC1tOTA4QXFaSER2Skotei1fMXdCb25KYmY4eE5uMEhPNlpZTUNTTXJLNnU2X1lyc0ZIdFJKTEI2Yl9qZTdaTVJwZGdiV3VMMVFRMFdlbEhwQV9IanpUVndpTXJqOU1rRzVQVGo0T0lDZEdRMUQ0aC1XWXBhX3o4dHlEcjZCSWNsOV9sakNQRFZZMC1BcDhmR2hNa0R3czVabEJ0TXEwMVE?oc=5
-  > City Council to weigh separate data center regulations from environmental, planning commissions Southernminn.com
-- **Previously undisclosed data center seeks key Greenville County approval week after moratorium vote - Post and Courier** (news; sustainability) — Post and Courier, 2026-12-07T16:08:44Z  
-  https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaFo0RG9xTkp2UGdaeVJSU1Z3VG1VMlAyWlppdk9BRmg0R0l6dEtpSjB3NUlCMUlzck9ieTZEMmpBRnJkU05IWmFpazIxRFF5RF94NWJRd3hxV1JVNlg0LU56RVFHMERfNmVVNTZTcXNtYjMxamRaNm5ySVA3b1RXci1TMlpQTGhYNHdqTUFIMTRsXzUxM1B2VzRBQXkwV0ZGbGU5TTZTam04NXlDOUhKOTZ1UUd1d21RZWZHemJwdGJOQTYtOEd5eWVvRDhtZEJGYmdvVXlWcnFpaWRxM2Yw?oc=5
-  > Previously undisclosed data center seeks key Greenville County approval week after moratorium vote Post and Courier
-- **Greenville County councilman proposes one-year data center moratorium - The State** (news; sustainability) — The State, 2026-12-01T10:34:06Z  
-  https://news.google.com/rss/articles/CBMifEFVX3lxTE03bTkyS3N2Q2F4NC15MmUyMG9aNUJHeEZsNmtvdU1ULW94QnpfN1BFbmhaTGZWczJwS3NMdG1oWkQ1TXRxWGZTSU5RZ3gyR2NvbG10dmprVF96NlY1TDdEMWVfSHNEOGFTTE5zSWZlNU4xNjZfQkliQ1NLRzE?oc=5
-  > Greenville County councilman proposes one-year data center moratorium The State
-- **Here's when leaders plan to weigh Cromwell data center moratorium - Valley News Live** (news; sustainability) — Valley News Live, 2026-12-03T20:47:38Z  
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3FZX1paem1vaDYtdDUzcldnNHhoWjhHbzhMS09aTTktT2w0ZHZGSGZvZFdMeW1SYm0wTmlpdXpERGdiMHRYZmVHU2N2M29sbEZhUHg3QVduNm4tRFZ2bVRETS1iNGlDT3Bmb3FUVXZqMS16aThYbjNzRF80N1ZCR2dHc3BVX3VhNF9NU0xnNXdkN3hqU01UWmc2WUg5Z2FHX1dqRVZOVWhEeGJZN0Rj?oc=5
-  > Here's when leaders plan to weigh Cromwell data center moratorium Valley News Live
-- **Trump signs the permitting overhaul into law, and data centers will pay for the grid - astig.ph** (news; sustainability) — astig.ph, 2026-11-20T08:00:00Z  
-  https://news.google.com/rss/articles/CBMibkFVX3lxTFBSMEVJVl9JN3plVkFrS3pBT1N4SDZlbXNCczBpdkxPNFZNYkhEejN1VDF0YlV0dXpSWXZPeS1CNm5Ldjc5UlVGMl9YTmVXTlptYWJjUGZhUDlkaHJjcDdPaXpES3FyMXg2WlhhZ3Vn?oc=5
-  > Trump signs the permitting overhaul into law, and data centers will pay for the grid astig.ph
-- **Commerce Targets Remote Access To Advanced Chips: New Data Center Controls, Five-country License Requirement, And Formal Rescission Of The AI Dffusion Rule - Legal 500** (news; general) — Legal 500, 2026-11-30T16:17:31Z  
-  https://news.google.com/rss/articles/CBMiuwJBVV95cUxOQWtiUnROeFNRZFZWbkJ1M0lRWnl3UjNmUmV0TVFyRWxRejE2S1JqcVZ1b0UxYjlEdzZPZGhIU1NwVDJxQ0R4aEhPRUdneGhXVlBFY2VxMkJyamJNUDNVMDZwRWVUaU9OVzVRUElIenJVQl9wVWJTRW94TnFNX1pia3JIeVVaMDZYYnFZVjVNb09vM0hqUEhkUVRLeXRJWXlWZHhSUmxCd1V4RUVZOXUwaDVZa1ZMeTN4Y0NyYmRISEdhZDdLeFQtdEVRSlNoRXVnZDgtb09qMnBhM0VyNklnY2pMR1d5WHlsbElyWGpDbnJseGdraHFSaTdqaTFWS3ZSeEtrcW1mR3gtS0JnUHNRbGZ1VlctNUVtYlVUS0tSRkpsNWVxLWpKdUdkTks3N1lST0xUZjY5RjFyZlE?oc=5
-  > Commerce Targets Remote Access To Advanced Chips: New Data Center Controls, Five-country License Requirement, And Formal Rescission Of The AI Dffusion Rule Legal 500
-- **AWS European Sovereign Cloud: Architecture, Assurance, and Compliance - CIO** (news; security-resilience) — CIO, 2026-12-04T08:59:27Z  
-  https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUF5cFdmeE9scjFFNnMwOVAxeUdtOFV6MTkxR3B0OW93MUdSTWI3TFVjVm1zdGtDZHduSTFGNXZ5cWlQalZsSUI5MXhuWFFodGFUTzRCUEdJbERvRU85N0tnOTFCcFVBMmVRdkVxS0FLcmctRmpOT2dPTlZjZTdBaHZ1endfaTJFX1lMV3hSa1JfelJDZUlNYWo5Tm9Iek1LUG15SUZLZUJfamM?oc=5
-  > AWS European Sovereign Cloud: Architecture, Assurance, and Compliance CIO
-- **Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems - Panasonic Newsroom Global** (news; sustainability) — Panasonic Newsroom Global, 2026-12-04T08:45:00Z  
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M003MFBYbVVWdURJaGl0cXotWF9aSVR4VVRQdVNqWVJPSnJBZEJCb1VRZG5SN05ZdHFzQWhDOWtwN2w3ZGt0YXNGRlNUUFBJTU9IMW8yUkpOZms?oc=5
-  > Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems Panasonic Newsroom Global
-- **US Battery Energy Storage System and Data Center Regulatory - openPR.com** (news; general) — openPR.com, 2026-12-05T02:40:03Z  
-  https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmpXRUdXZGxhQXM4cFJCZmxvYS1USnNlQTNjWHVITThfdXB1TFc0Vnd0TUNzSFhqVVJfS0hsZDZ3WXVZOVF1Q09kb0U0TEg4bjZsajJZSGFac1JqREV1dkViSmtVa19jNWI3ZXdIOWRMbWE4MVJQTUFDN1lsaDlsUFl5QVA0cjhhRi03WGdyQWMwdDNKQjc4QU92MA?oc=5
-  > US Battery Energy Storage System and Data Center Regulatory openPR.com
-- **Councillor Nann revives AI data centre moratorium debate as city undertakes $200K study - The Hamilton Independent** (news; sustainability) — The Hamilton Independent, 2026-12-04T15:53:43Z  
-  https://news.google.com/rss/articles/CBMiugFBVV95cUxONFR5OXgzVGhxNWJfS2Q3ZDFGWHpJVUpuUGNqME10a0NWUnZCME1TVFFRTjdPQWdUYnNWLVJiSDNtVjhqZ0NkMVJaaTlmY0pCa011SlBlNjY4Y01UbHFva0lfcnpjMFRiRDFCSjJQbkc3TUhJVjJsSUN6b1pIQkFSTmFLSDEwLUNmb252ZTN1ZVk5WFFiS3B4VmJRTVRIMFhIcXU5S0RPUG9lYUJhY3BMczR5QTRPbTNlbVE?oc=5
-  > Councillor Nann revives AI data centre moratorium debate as city undertakes $200K study The Hamilton Independent
-- **Alberta proposes new data centre restrictions and relief from northern electricity costs - play 103.7** (news; sustainability) — play 103.7, 2026-11-19T23:08:17Z  
-  https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclExdjk4T1lFV091bF9lRXp4LUVudWtfd1hmUTdrX05QU29sQ3hoSy1fTWdaTFd0UVBoX2otM19ZcFdjTWNuU1FWNWpXSFZFaG9CanJ2b3NRRjJxYzdBUm51d1dQN1RDTHFaWHNrZlVaa2NDMGowdnY5Z3hCNnA0MmJsc29zaXZ1Ukd6R1VSMk5SMzNFQy1QVEkzRjlPQjd5NGpIX2JfbVRuZGdmRGR1dGJRYVVseDcxVjJaMDMxN3podw?oc=5
-  > Alberta proposes new data centre restrictions and relief from northern electricity costs play 103.7
-- **San Jose Planning Commission recommends data center standards - San José Spotlight** (guidance; general) — San José Spotlight, 2026-11-20T08:00:00Z  
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGh2LWU0SE16cFhLQ2NqOUZjTnlJOER0WU41VVRyNi1OVUpaV0EtOEFRZlI2OXV3TUl5YmJHMjNnTFJWWDFGek1VRjBCUXRfMnZURHJaZXYzTHdnbUFmbXVacUF4eEhnUzJOM2pOVzNFT1J1eWVMVkZPX0VOUGNmeDJ4MXQ3WUFydl9pZUJUVzJFV3Q1emc?oc=5
-  > San Jose Planning Commission recommends data center standards San José Spotlight
-- **Bow Planning Board To Hold Second Data Center Hearing Before Making Decision on Moratorium - InDepthNH.org** (news; sustainability) — InDepthNH.org, 2026-12-05T01:04:37Z  
-  https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOE9tOFZnWXhTaGhibzd5Rm04a1hWZS1fQW5ubUFSRXppY0Z4WU5HR2I4cV81OGRmcklQdmpJZ3lyRzhaTXp2dWtKWHJhTTdvWmxNMV9sQzE2ai1zempuVENYd3pscmNwNzBrazhJb0pjcmFEcEVobXYwV2dCcVFQVFdNUE9UTHY0a0ZKVjVNekhha3BnemVpaThSaWpHbEwtY3lyQ2VkRTlsalhUbEQ3Um13ZkgteGJFOHU3QTlSTVR3dw?oc=5
-  > Bow Planning Board To Hold Second Data Center Hearing Before Making Decision on Moratorium InDepthNH.org
-- **Bow residents divided over moratorium on data centers - New Hampshire Public Radio** (news; sustainability) — New Hampshire Public Radio, 2026-12-04T22:29:00Z  
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxOakZhS2NwaGc4ZUtxV25GTGxadGhLcm5UdDIzSjJvejVsWGFEQnpmV29QQzN1Tm1tUVBYMXgyNXczWEhlLTE5czlkbWxUOEttWUZFR1h0T1dTTGVVcFE2bndCWXMzcVV6Z0pJMnY1dTFHXzBxTnVWa1lsNmhESkJlVmh3YUxNUVJwWlVkRUxxZzRwOEQ5TUgzSg?oc=5
-  > Bow residents divided over moratorium on data centers New Hampshire Public Radio
-- **Even an aggressive moratorium may not be enough to stop this huge datacenter - The Guardian** (news; sustainability) — The Guardian, 2026-12-03T19:35:00Z  
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxObFpzR3NCdGJhb242SFJkRkZCdS16dkpsTkhULXpaLVZNQUYxcGZuWVYtUDlqSGplY3F6cXZ5cTZXdmJQVmdPUXlleGU4WmJYLWxDZU9GQXFjNi1oT01nRDNzbFYyZzgzVTNnWHhqMGRuT1p6S2J3VmdxXzU2ekR3dHJGbzJndUxveWZrVlpkMmsxb2c?oc=5
-  > Even an aggressive moratorium may not be enough to stop this huge datacenter The Guardian
-- **Cromwell passes data center moratorium, stalling plans for what could be CT’s largest facility - Connecticut Public** (news; sustainability) — Connecticut Public, 2026-12-04T21:31:00Z  
-  https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHpyR2R2UzY3VEctZHp3NzdfcktXc1htV0k1Zm1zZWdkNmVDR0xtNmJjSnIwUWdObWY5dUNfZFc5U1FDbFd0NVVHWU12bnBUU1NvNTZEMFVTUGhXS1JkckwzOUVhLVM3bkRScnhWZV9aV09kdzZTWkNrSjUtMHdzSA?oc=5
-  > Cromwell passes data center moratorium, stalling plans for what could be CT’s largest facility Connecticut Public
-- **Cromwell enacts six month moratorium on data centers - CT Mirror** (news; sustainability) — CT Mirror, 2026-12-04T19:41:54Z  
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGxKc2E1bG5DeUY3eVdpQnF5ZlgyM253d3ZTSlo5Q1FFcjV4eWVnYUFHV2pSWkZVU0ZYc0tRcnpKZkw5SGN4QzdfY3Nic1JLdEpZV2czUnpZdU50cF82NzJURUdMRVJUNGJjR2U5WVAwLXJ2dlByNkIwaU1PNjkzVGxUMEE2RU9pXzU0RFln?oc=5
-  > Cromwell enacts six month moratorium on data centers CT Mirror
-- **Bow residents split on data center moratorium as board delays decision - New Hampshire Union Leader** (news; sustainability) — New Hampshire Union Leader, 2026-12-04T21:31:12Z  
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxPeG5wdFRoQWcxMzUxbE1IaEI0cXdKelltR0o0UV9Sem9CMmcwQnoyUXhyU2poeFhMYTdfMzVFYUJMQWZqN3RIek52TjdmX3hnQmstNkxMNmFfQldDd25CT0tGSG5ySTdGb3ltQ3p4MGlQS053MHdNcHJxWkZaRUZ1UmtwMHVtUGQ1ckZqdUpuS2hKNERlcVEwb3p2bXNHVjJuWEhLVmln?oc=5
-  > Bow residents split on data center moratorium as board delays decision New Hampshire Union Leader
-- **Illinois Lawmakers Pare Down Data Center Restrictions Plan - GovTech** (news; general) — GovTech, 2026-12-04T18:47:58Z  
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHdvZE1rUDZpLTdqcHU3WFVfcW5iYlNHdXlOOGdFSXVpb1oyS3NZVkxBZUdvVkZWNWwtSHFjTUtuVXd5ZVNyc0RBeXEwWmVkVnJFRVhzS3hGOWNEUTd4R3ZhcmV2SmhqQWVTdThxZlpoVGh4NW1DSXF1OEgtUG83WHBGZzhFYmZhYUtlZ3NmZ0doMTA?oc=5
-  > Illinois Lawmakers Pare Down Data Center Restrictions Plan GovTech
-- **Salem City Council considers extending AI data center moratorium - Statesman Journal** (news; sustainability) — Statesman Journal, 2026-12-06T12:03:00Z  
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxPR1ZUd1ZVXzRYVnlaa1dRSnlrRGtYVGpRbDd4ZXRuT19Vc0JHN2IyR0JCY0U2TzBKLXgwYWREN1QwVXFpa245NnVJekJzZmdqWGZOcHdBTmFCWnlERDhzVzcySzBFUlRUa0tuc29FREhfVDFDZ3c4NWhzaTBJOWdMTElhNFg2aUY1bTNXcy05NGl2UjJPalRaRXJXRmRWYnNKdlV6MTZKUURETVFoQmJxWDc3MXh5MlIzeUhfcTh4ZS11Z3dkY0JnVzBBZ0E?oc=5
-  > Salem City Council considers extending AI data center moratorium Statesman Journal
-- **NH residents voice mixed feelings on one-year data center moratorium in Bow - Concord Monitor** (news; sustainability) — Concord Monitor, 2026-12-04T17:25:35Z  
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxOYklTeFBHYmQ2M00wVzIwQ29HenYtX1Riei1jcDAwenZxVldkWjloOU4tcjBZR2JMaEEwTzYyRkhXNzU5WEpVN2hkSUQxSFRPdkhHZFBWbWlwQ3ZrbWx0Y25JUUlsYl84c2VYOEZzOElCMG5tRXYwaVRMUUludGs0RWRTLXZZc0VfcHNWeA?oc=5
-  > NH residents voice mixed feelings on one-year data center moratorium in Bow Concord Monitor
-- **Data center moratorium passed unanimously in Cromwell - WFSB** (enacted; sustainability) — WFSB, 2026-12-03T09:24:00Z  
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxPU3NDZFVNN3gtVDRmUG1lWGRNN0c3d3NOcm8ySWRuOHQ3ZXlWdzNQRno1cEkydVdQcjdaZHZ4akxrRVBjQUUweWJnUndaWEZrR0FGbHg2aVY3X0Z6eEZmamJsajZiWHNJVTh1dTBScGJEYnIzRGtzU3NXTnNoRWhBOUVWZU0wbUdzY05wTUxmZFpwbGxIMU04Yg?oc=5
-  > Data center moratorium passed unanimously in Cromwell WFSB
-- **Butler County poised to extend data center moratorium another 6 months - Journal-News.com** (news; sustainability) — Journal-News.com, 2026-12-03T19:01:32Z  
-  https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUGJaQ1NYQm8zRW8wem1QcFBNVFdHRDZEd3N0cmd3SVBhU3pLVFVDM2VOazBWeHFQZkdqSUVweHpTT25SSW5ZOGZwRXZ6M09aMlVhLVl2eFpNNjRTSlp1VExxUG5uNHVVN2Vlekhfbk83dnBrNlgyOE5WZVZWMlJCMm81VXJjV1E1bFNla3pjY05vYm10U29EV3FnanhzQS1sS1RER3RTT0JSZlFxbTFxbmRyNFlSUF9IemlFMzBxc3cwa3IxeXBHS0RKWldOSDlWTGRrLVZfa1RpeWRBQkhUdlE3YU9haThweFRv?oc=5
-  > Butler County poised to extend data center moratorium another 6 months Journal-News.com
-- **Microsoft plans large data center campus in Aurora, proposed ahead of moratorium - The Business Journals** (news; sustainability) — The Business Journals, 2026-12-04T14:53:00Z  
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkRMVFU1U2FqOGFNc0JtR0lPMTA1MVMyOTdsdGJzNk1ZTnA3YzRLUnl3aGMxQ2tuc21oUzJ0c0FESkdUZElodUtmSTI4M2hSdm14NHJRenpoczFSb0N6NjU1Q2RnWVIyeHhITmhmT0M5MkwyYTdhRWdqQVVwcFZhM2FQeU9JdEpKOFk1aGtIeUE0UUUzZEoyOA?oc=5
-  > Microsoft plans large data center campus in Aurora, proposed ahead of moratorium The Business Journals
-- **Here's when leaders plan to weigh Cromwell data center moratorium - WILX** (news; sustainability) — WILX, 2026-12-04T10:07:42Z  
-  https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0NVYVh2VWhxOEJPRFY5RWhjRlhZbm42UHVkUE4yUWJlNkFHS3ZXVEQwRXlyNklUMkRsQmRlajRHYzRPVV9wRjlVYWU5Y2VEUFozSFgzQUh4eHg4bWxKS2F5MWplNGYzUDVQaGQ1am9fM09RUmREOGxuZHNOdlJQd1BoMmdvTVZweHRVVTR2NlA5MW9hNDdBWWxvU1JPdnZqcWc?oc=5
-  > Here's when leaders plan to weigh Cromwell data center moratorium WILX
-- **Data center moratoriums continue to climb - The North State Journal** (news; sustainability) — The North State Journal, 2026-11-19T08:00:00Z  
-  https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1phUTBHZkJWWDhSMFhOUWx4MUZiR3h2dGQ3N1ltMF9LZnNGZTdjV2hPMDhPWENXaFB0cjlCaFgxVG5OaDdGd2RPNENxODhiekZkUHdMSGxOV0xyVl9fOXBjY1NRVV80d3Y2VXo2OVZRbXNvU0ZNem1ER0ZGaHFJeEt0bw?oc=5
-  > Data center moratoriums continue to climb The North State Journal
-- **Town officials set to propose moratorium that could derail Kraft data center - The Boston Globe** (news; sustainability) — The Boston Globe, 2026-12-04T06:30:00Z  
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGtXUWt5RWxCT3U1R1JmbEVqeDZ5UWJuaGlGMkVtYmhYRHN2WF9qa3EzUWpsTDVDVVI0VzZaalpKakxTUHhnT1pOeTJqSWZhUVJHZU4wS2dYNUlwRFRHOVpJc2hHMFVZay1VS1REVUFhcW1PdHJrUzdYOUxvTXJGbnpvYUVzc2JSQ2I3dA?oc=5
-  > Town officials set to propose moratorium that could derail Kraft data center The Boston Globe
-- **As Bow considers data center moratorium, what we know (and don't) about the project that prompted it - New Hampshire Public Radio** (news; sustainability) — New Hampshire Public Radio, 2026-12-02T21:57:00Z  
-  https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1AwTTBfbUliaXp6UDBqbFFCZ3VsT2l6S3hfZ05wNXliS0JXNUZfcW5MYU9qYjE5NWgzWlZXcHR4bVc5WnRFQ1VaR21jNkJtU2VQYVNrNWw0SVZzTWozMkxzN3hNTE16THVFTjR1WnRhWUtiWG5OZ0VITWl2V29SdlBxMzRCUk9OSDRmWGg3MXBRaTZKcDdYY1NJQjdxRDRkcGlOWDFJdVZTVlhHako0bW1GaUNTT2NwQ0FteGdPVWtDNHB1X2dRMjl0dHNKQW56ckE?oc=5
-  > As Bow considers data center moratorium, what we know (and don't) about the project that prompted it New Hampshire Public Radio
-- **Delano City Council votes down 45-day data center moratorium, approves additional report highlighting potential impacts - Yahoo** (news; sustainability) — Yahoo, 2026-11-16T08:00:00Z  
-  https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1duTVR6SVFLMmxhNzI1b1FiRkRHMFdlNERIUFZqSVJ1M2JNSUlmUm1KdXBaa29vUzZnQzg3T2NIMksxbnEwUXFPSzE0Yl9ReDZsZk0zMjhlYWRGNTdXWkR5bk5wUTRMRmJpQkE3dUo5TUFQTjc2amdQSnNFZUNmVk1HZEpIRVd0?oc=5
-  > Delano City Council votes down 45-day data center moratorium, approves additional report highlighting potential impacts Yahoo
-- **Trump signs permitting law barring data centers from shifting power costs to other customers - Superpower Daily** (news; general) — Superpower Daily, 2026-12-04T15:23:46Z  
-  https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVQ0eFVaVG5lVEg5TWp3dEctdGF4RjRMWHpqUzNRaUlNM29FZTFiUnB4WERfRmdaUmduWDE1WUtoZW1jR1IzVU9NdkVTQ0JsVGFuSmFSRXFRQXcxRExoZGt3Y2FOLUpuZ3I4bmxYNEdMRHRZaUJwbmRQU3JCa0VjNHlCbllhb0xLZkdqQXhPbWtnSksza1FsVmFFNzUyUE1BS1FoQjdBRDZpaV9BTjVKY0o3RGJqeG92aDNUODdUOGlkMkZB?oc=5
-  > Trump signs permitting law barring data centers from shifting power costs to other customers Superpower Daily
-- **Trump signs law making AI data centers and Bitcoin miners pay for the grid - Pasquale Pillitteri** (news; sustainability) — Pasquale Pillitteri, 2026-12-03T08:00:00Z  
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxQODNDZzZ6VW1JZXNpWWhXUEJpcmpHUHpoVnlvMXFRTVZiVFJ5NVptVDBGQUJwaTFiVG5VbHJnSHJDVUxXSW9YRS1HMFRtVmVKTDBWUG9JZDYtOGQ1eEhfV0ZXQVdUNmIxSTZ2MktKMFFSWm9rZVVrM0tUQ2xwWEdkT1pYZkZYQ0tPeVoxSWRqRGt1S0p0MFhfU05raklPVThM?oc=5
-  > Trump signs law making AI data centers and Bitcoin miners pay for the grid Pasquale Pillitteri
-- **Lowndes County commissioners to vote Dec. 8 on data center ordinance - WALB.com** (news; general) — WALB.com, 2026-12-07T15:41:00Z  
-  https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlA2MVBEbFJrWmY0QXVNWnNhYXl4eFBqOE1SQUdqRnJEVDJtSXdOS3JpY1d1eUctc3BOZ2xzcl9nX3lMNEpDSVdjV0VER0pmLW1lbVUwTDBRS1FYWVd4ckFPSC16SzRNN1JCUkxHamhnSXFNN1hnYk1pUTBiV3pwWE50OGYzVkhRTV8wS0xvSS0tX3owUmJCekVR0gGuAUFVX3lxTE5nYlJ6T1F4QVhLMS1NVHdJbDcxTF81cXRCX1p1ejN2LWlmNmVqMERoOF9ucUtFeDQ1RjZpdzZZV2pCcFFNS1N1NUNLdms0SFZoVkNFR2VCSGF1QkItVko4eUhyOTVYTUtFdUhDS1pRb3NKcUpNdHZwdEhiZ0ZIR3JobzhRRXN4Ukk1NVRnN0I1NUYxNzcydklnWTdNZGxEazY3aW5jQXhHSEFIc28xQQ?oc=5
-  > Lowndes County commissioners to vote Dec. 8 on data center ordinance WALB.com
-- **Cloud Service Providers Uganda: 2026 Licensing and Data Compliance Guide - Global Advisory Experts** (guidance; general) — Global Advisory Experts, 2026-11-22T03:12:33Z  
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzhOaG13VUhRVzZLTy12MTJ3Zl9oX1gwMDhOVFMzSlhMSW5PZGRKcXV3a1JtZnBkMXZtUXNFaVpMRlBaa0JEQm96U1JCMUFvNFU0ZnNNZ1VKUmFsRDFPMU04WkVqVGpYcC14MXpQajhjMkdUQTdIYWNabVU4MlRJSm5sZHpYRy1XY2k2eGZkSTNwUk5rZ3c?oc=5
-  > Cloud Service Providers Uganda: 2026 Licensing and Data Compliance Guide Global Advisory Experts
-- **Kuwait unifies government cloud services to boost efficiency and optimize spending - Kuwait Times** (news; general) — Kuwait Times, 2026-12-06T20:50:23Z  
-  https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDFrYVpkYWRSYVhUUGFNQ0FtUF94QTBneHJJWmJxb1V5LVBYU3ZTMXBzN1FicmFranhEbXFlSHFwT3N0TmlsM2hKazNUbWJJVnZxTjQzbU11V21FTTlvNkR6MU1LNVc5ODVUZjdZN0d6Q2puaE5aOHhSNXBqeVBSWXBxZ1JaOFQ2Sm5aYlVOcWtGLVpSQjBIWU94UUx1Z0oxaXlBb0FINVJaRFJyR0R4Tl9uNTJuVlBIUDNxNjdsVmJqcUtQdGxhTC13V3o3RGNEQ1dDOG1R0gHaAUFVX3lxTE9QVzBGNjhfYkVpdE10dDFuUHJBWWJyNWZLX0NjUXpxR3NIeEcwLUU3Z2lVYnZibno1Wm54b3U2UTdQQy1WWGw1V3BtV1lNTVh0Rkd4dUVEblJnWE93aklVd0Izejl6TTRWTExVNHVWeURrV3FDNTV3QXNQVWI1WUs2ZlhCTC12ZWRsNDEzQXlXTjAwc3dXalRUOXpPaUl5TTYyT25OOUxSUzdSbGRHVVB2a04tV0FiaUZ2ZkV3MVVzWmNLV2NXbVVzS3RTbUZYbS1nRmlQLV9Jdy13?oc=5
-  > Kuwait unifies government cloud services to boost efficiency and optimize spending Kuwait Times
-- **El PP anuncia que derogará el decreto de sostenibilidad de los centros de datos - El Periódico de la Energía** (news; sustainability; original in es, untranslated) — El Periódico de la Energía, 2026-11-20T08:00:00Z  
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWN2UVc2a2hpcExXc2RsQ0h0bXFmcmFKdzVlVHQtTUZoWUFRXy10TkJUMlRzN2puaDROS0pwejlFb3NEdlhWd1EzTjgwMnRGUDBTVzl1T1FMLTd2MW9uWlVoWjlrby1GT21oSzZmQUlWQTF3Y21qd2E5azZyNDBFV0NwTXh0Y2s4dm9oY25YcDFQbDdlY2pSZXRtRi0tU2RMUE5zVlFsZXdJVmdzdThKZTBWb2hZZw?oc=5
-  > El PP anuncia que derogará el decreto de sostenibilidad de los centros de datos El Periódico de la Energía
-- **KI-Rechenzentren stellen neue Anforderungen an Kühlung und Energieeffizienz - it-daily.net** (news; sustainability; original in de, untranslated) — it-daily.net, 2026-12-04T08:52:09Z  
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxONzJnWWloRVJsV2t4a1BzSmgySEF2S25RU0JsSWcwT0tiSko3TkRiN21pZzlnV0M2eVFndDdQRk5oX2p5X0hSci1BUGhFZGc0TnlNMmtiX1YwZVFMRmdaY2hZTkg4LTZGWDJDV3pXb0dlZXA3MHFyZUNBM29PN2pMQ2QzU2VqWU5YemRCSFpWWUdnMGF3elVReA?oc=5
-  > KI-Rechenzentren stellen neue Anforderungen an Kühlung und Energieeffizienz it-daily.net
-- **静岡市 系統用蓄電所やデータセンター設置規制の条例の制定について環境審議会に諮問 各地に蓄電所設置など計画（静岡） - Yahoo!ニュース** (news; general; original in ja, untranslated) — Yahoo!ニュース, 2026-12-05T07:20:00Z  
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmpCMHhXcWhpSjU0S011MEtuTnhTa3BTYUM4SEZzZjJKSE5xdWpZMnlTUG51cnhnMTJBNmdRU2U3NDVoR3ZyQkNHelVYQzhpeWVDeHdiUVJTaVF6TTNtbnVLMUV2Yl9TRVlidnN1aXh6QTdUdEdzOEdwR2hPZ3dsa0RNNEIxOGlJWkxDSUxn?oc=5
-  > 静岡市 系統用蓄電所やデータセンター設置規制の条例の制定について環境審議会に諮問 各地に蓄電所設置など計画（静岡） Yahoo!ニュース
+- **Scottish Government publishes its draft framework for hyperscale data centres - The Herald** (draft; general) — The Herald, 2026-12-08T18:19:07Z  
+  https://news.google.com/rss/articles/CBMimgFBVV95cUxNODNNTVN5RVMteVVqOWdBb1FGT2xsNU1CNXlVRFo5dV9qYjEwT1FlWWNZT0hkVENHUE5zTkxkOGdnUUx3dzlDbjE4Njc4X2NBdUZUUjV6c3RsdTN0T3k4MkFvOXRjVlFIMHlqUHJGVW1WaXd4bnZXQnRVWHBNaEVvVWduMkE4aVJpZlZZTnNGdk5iSy15WWkwQkNR?oc=5
+  > Scottish Government publishes its draft framework for hyperscale data centres The Herald
+- **County Commission passes first reading of data center regulation ordinance - localmemphis.com** (news; general) — localmemphis.com, 2026-11-23T08:00:00Z  
+  https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQy15VzI4akZJbmNoNUptdW9Cenh2UURpQlBEcEFSbU54ZGZESmlselJ5UHNkeExrdXlOUmhXRm85Y1ZXYVBkcWFTMVRrYTBGZ2RpWXczazJELWExUUFZWTRJNHA2UVVYYWpJNVp3NHZ2a1RSZldZQ2dsV25SQjdReHA0UXVUODJJTEFlNEZfOEFCMUxhQVh5QjhuampUTWxsTG04Rk1MeGRRc1I3THpJbTZDNm1sbUEzNnZIN1JMNWdnRGNPckR2cnNpb1VWNXZJSkM0VDMwMUNTdGJvck54aElyUUJJQzE5SGJlOUFqS3B3S2doNVE?oc=5
+  > County Commission passes first reading of data center regulation ordinance localmemphis.com
+- **Data Center Coalition Makes Six Sustainability Standards Mandatory - TOKENPOST** (guidance; sustainability) — TOKENPOST, 2026-12-08T11:17:09Z  
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QUnR2OVptY2ktYmVjWjNmQnFCcmdKVkNfTVpDOU45YWVsd1R4X1FETEJZWERpTXVfR2hnZkYyd2YzVWQwSFNWRDEyZC1KaWs2aUJmNUVQcjMyVHc?oc=5
+  > Data Center Coalition Makes Six Sustainability Standards Mandatory TOKENPOST
+- **Montrose County drafting data center regulations during moratorium - KJCT News 8** (draft; sustainability) — KJCT News 8, 2026-11-18T08:00:00Z  
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXZxeF85SnRrM1lEMm1WU1Z5Yk9mOUNpbFc4ZUtQalFrUU1HT3FWNTc4Ulk5bkdQX2hCU0txWHlQY1ZhRnZIZkczb0twTDRndENncWZPc1U4SExiNUM1MERHZnZ3VDhSd1ljWmZBYWZKazVJOThCUUE0RUZ2aGF1ckhKQ3FONTg5MjBUVWRtdkxwbnBkdnJlMVNCYlNJRnJVRkxmWTZtZw?oc=5
+  > Montrose County drafting data center regulations during moratorium KJCT News 8
+- **Commissioner calls for data center moratorium in Washoe County - This Is Reno** (news; sustainability) — This Is Reno, 2026-12-09T18:00:00Z  
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0w5SS04UERDS1pwb2hOd3JKVVZMWGQ3a0V4Rkd4cXI4aVZZVXVRSGxTa3pwNmJ0Sks5RkhJODdfRTBxU1M2ZFkzVFI2Q0RINS1HVzNvRjYtczd2b1FkaTM1T0NSdE12Y3lFVmFmTDJQcmNRSmthbDRYWFBpTm9RVGJ0Q1hvTms?oc=5
+  > Commissioner calls for data center moratorium in Washoe County This Is Reno
+- **Halifax County commissioners unanimously approve 12-month data center moratorium - rrdailyherald.com** (news; sustainability) — rrdailyherald.com, 2026-12-08T20:53:00Z  
+  https://news.google.com/rss/articles/CBMigAJBVV95cUxOSFkwQTBlNnZuT3h0NExKWkNfSmxfUnpzczZDZFBTa3g2OGl0NTkyUmk0U0NkRnU0TUFjNmlCQU5Xb3RUdmg5cU95cWRoSWFqdXF0bU1SZF9KRzBybEVzbDZhR24wdXF1emhlbEZEUnc3NjFGT2d4NHQzS1l3eE1RM001ZThqSXlZZndaaFQtelpyUmdCMXZIYnhDOWtpLXRtajVkODNUSGo1M3RiQ254aGxBWlNDTFVKWXZzU1BUOC1NbUFNdGZRSm1uQ3VnWXppNjNFSmVleXZUUklJckl5UlFNUEVBOTM0T000OFJSR0pWMVdwc1RJU0NRcTZ6QW14?oc=5
+  > Halifax County commissioners unanimously approve 12-month data center moratorium rrdailyherald.com
+- **Burke Commissioners start data center moratorium process - https://www.thepaper.media/** (news; sustainability; original in la, untranslated) — https://www.thepaper.media/, 2026-12-08T14:18:00Z  
+  https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQW9CaVdRS3ZJWDNyNFpRTG1sRzZHcFB4aThHUHVKQzJUbldzV1h6Q3NQY2ROVTRMU3FtYjhJb0RNbF8wZXZSX29jS0JQZ3lLWVk4YV93czJxNWozdi1WOVBzQk8zWFJHdVZjSjhISkZPM2JSTXhkR0dfd3BlM2xtMkhnUWlnMGNkYjJjeEIxQTcxSXNacjIxeHlOeDNvX3V1SllET1NRZXNTZEJZSXI1V29pV0U3QjNCMW9PZ0ctX2poaEJEcExzUC04TzBSYUw5YzFoYWxHQ1hJV0ZyVHJaaVd4YnJUdw?oc=5
+  > Burke Commissioners start data center moratorium process https://www.thepaper.media/
+- **Greens call for moratorium on data centres - echonewspaper.com.au** (news; sustainability) — echonewspaper.com.au, 2026-12-09T11:19:02Z  
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXg4X01nQWhHdVlyM21EWFR2eDJBZldzejZpd1JERjZSUHpreERPYzR1c1ZxeHpzNnNQb0Z5em1HbEIyWWdVenhhTWhkSVZKUzV5aThhSGRPbWRlSC1lN2NiSUJmM2FXSGNNdHZXTTJLSVplUGpRWFZwam5RVjdVLVJtMXdyZk4zZmJxdGJxMm8?oc=5
+  > Greens call for moratorium on data centres echonewspaper.com.au
+- **Green Charter Township opposes ITC routes, extends data center moratorium - Big Rapids Pioneer** (news; sustainability) — Big Rapids Pioneer, 2026-12-09T14:46:34Z  
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb01xcEk4V1prZGJhVEphdXFkQVRnY09NZTdUWVhwSm5jSXRHNUpjVUo0MnNWUl9IeFBYQXg2MUtfdjd5XzZHeVpYTzNQV2xYcjlMdVlHcUR5SHBvSW5DMUkwUThGV2E3ZUpiZ2FkeU95WnViRG1PbEtsV2VWRkRpNG5IRU5jdmIxWXBaZzhmd1ZieHctbWZHNDlrT0pjMFFIekN0SWxvRzlMdw?oc=5
+  > Green Charter Township opposes ITC routes, extends data center moratorium Big Rapids Pioneer
+- **"AI Data Centers Could Destabilize the Power Grid... Regulations and Compensation Framework Needed" - 아시아경제** (news; sustainability) — 아시아경제, 2026-12-07T21:30:00Z  
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hNmtaTE9ZM0FpeU9pc01iZGZZYVBrNENra3E3dWRSNllvNG41T3Vvc1BLRlowazBGMzFwNUJGMk5DT202THN2YnJINnNvSG45YnY5dlU2X1dxNHJucnNscF9zbDA?oc=5
+  > "AI Data Centers Could Destabilize the Power Grid... Regulations and Compensation Framework Needed" 아시아경제
+- **Committee recommends Jacksonville enact a data center moratorium - Jacksonville Journal-Courier** (news; sustainability) — Jacksonville Journal-Courier, 2026-12-09T11:13:30Z  
+  https://news.google.com/rss/articles/CBMirgFBVV95cUxPOFA3SU5WdkNwT2VBbWplOUlma1BFNHlfd3kwWXgxbm1UcWFrb2NERzBjZ2tKRFE5V25TdHhrZmstVXY0UUE1bDBFa2lqbnpHeVQwRG5GdDBNb181RXlXc1RQb2RBbFpHQUJ0UVRMMHVQTlI1UUkzTGUtdm5lSWhiNEdxd0I2c1FUajQtejU2Q0R1ajJsQ25CVGpjOFcyU3BFMmRxU1NPSW9vclJ1TFE?oc=5
+  > Committee recommends Jacksonville enact a data center moratorium Jacksonville Journal-Courier
+- **Navigating the new regulatory landscape - Data Centre Solutions** (news; general) — Data Centre Solutions, 2026-12-10T17:15:08Z  
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzd2M3lMV05UcUdvUWpiLTl0MHF3aXhBZ3JaTzVVVzAyODNSRHV1ekdLNURDb0g3aTVfWjhqOWRrUVg2N21JLWNmVDlfdnhuQUJmUnJpMllpRjVDVEU0Ymx5aHJtOG51eXptNFNzeFJQTVJ2M2xVZWx4WXc3NGJtQldldTZLaFk?oc=5
+  > Navigating the new regulatory landscape Data Centre Solutions
+- **Huawei Unveils AI Infra And Data Centre Resilience Frameworks At GITEX GLOBAL 2026 - Newswav** (news; security-resilience) — Newswav, 2026-12-09T15:04:00Z  
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxPUG9yazc3OGFnTjE1RkVYajJYOG5UT0tpRTVOLS1FOFZtTC1GaDhXS255RG9oODl6Mldwd3lFaUllZlJfVi0wbUtjRkNRd2FrVFgtbGZ6cVdjRUhZLVY1NGd3V1F1bnp4LUZKUDBkZ0MzWjRjeGRQOVliM0ZhVkhmR2Q0WmRrajFfa1lSUkZUQXN3MHVtZUVnMm1BOVBwNkljODVSVHVtcVlSSVFUamR6Ym9wem9uZjg?oc=5
+  > Huawei Unveils AI Infra And Data Centre Resilience Frameworks At GITEX GLOBAL 2026 Newswav
+- **President Trump signs law on data centre electricity cost protection - Digital Watch Observatory** (news; sustainability) — Digital Watch Observatory, 2026-12-07T20:01:00Z  
+  https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN2NfNndkUzdwN0xCZlRwN0k0Q0I0Zm5DSC03S29jSzdqd2RUek9OT1lEazRsTExaODJmampBOG1jVEQxNUktYm92YnhtSFJWdUFPalh4c1lNcXRHWE9HTjFtR1B5WnkxaUx3dlBWNkhGYl85Q1FEUXNNa1Jldw?oc=5
+  > President Trump signs law on data centre electricity cost protection Digital Watch Observatory
+- **Scottish government data centre consultation signals significant change in approach - Pinsent Masons** (consultation; general) — Pinsent Masons, 2026-12-10T18:57:47Z  
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3JSdGQxSUVSR0tvZHhRVEZSdlF2SWxZeWhYYUpveGdQSXh2RmVSckRrUElOZnVtal9XZE4tc2c1NzhsUVpYRXlyU1A3cmxuRHJBYVUtcXh1MFZja0ZfNGc2cGZPZFRST0VQbk1ZeUlpejVRaXAwNk9OSU55NkRxWUZycWpyZGdZWVBYMw?oc=5
+  > Scottish government data centre consultation signals significant change in approach Pinsent Masons
+- **Rapid City Council advances data center rules, rejects calls for moratorium - The Rapid City Post** (news; sustainability) — The Rapid City Post, 2026-12-08T12:15:43Z  
+  https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2w1YXR4VXpqQkIwNUtZa3ZQdFN3ZHBab0c2OUg0Q0tSaHI0eEVJblIydTZUcHhXamZUOUtrWUJHNXRRQ3lWOUxyVnZLU19QYThHVC05U0JJRmk4VzBGWldGS20xNFlNTWFtS1gwQjlmUi02T2Q5SkVLWEhhY0JOQ3ZmdlZsakxnVHRLd3djOGN1RVJ6?oc=5
+  > Rapid City Council advances data center rules, rejects calls for moratorium The Rapid City Post
+- **County Planning Commission Recommends Tightening Data Center Regulations Through Overlay District - WGRV.com** (news; general) — WGRV.com, 2026-12-09T08:08:36Z  
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGVCUTRJZ0FSbHpuZFlBZVJLenZJWC1zYXliNGNteVlRcGdEU1luZEtfTDRCeTVEYU1MdlBQTU5MS2t5WU1hQmlsMDN3RjBzUHpNLWJTV2VQQ3lwS3MxT2Izdm52NlNITW9XdGFHNkJlS3I0a2JSR3pNTzNsUkFaR0JUZUNtbkFfbTJkSnNVNXcxMWFodzFXNHFZMU1MTjhvMHVOZlVVWmpHYzZuczRVVmdVREtmUQ?oc=5
+  > County Planning Commission Recommends Tightening Data Center Regulations Through Overlay District WGRV.com
+- **New data centers in Aurora? Not for now, as City Council passes temporary moratorium. - The Colorado Sun** (news; sustainability) — The Colorado Sun, 2026-11-25T08:00:00Z  
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxPbk1val95LU9Vcm1wc2Mtd21RV1ZqVmx4UmJCYnA2c2stbDUtSlk4ay1HYXVOSWotRUJXVTBVQXZzbjlfX3NCN3lWOUlJT041SFU2RzdfWGNJVjVYZWdIbHk2N19wUXFwT21wRU1YUUFwNXU3Vm1vS3ZvaEYzSGdsR0ZVVzh0SVlGODhhcWtLSQ?oc=5
+  > New data centers in Aurora? Not for now, as City Council passes temporary moratorium. The Colorado Sun
+- **San Diego City Council extends data center moratorium to protect resources, plan development - cbs8.com** (news; sustainability) — cbs8.com, 2026-12-09T00:28:00Z  
+  https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT0xQWmtVVi0wSXl0d2d6akh0UmxuZWZEUXBjczh2TkhwTnBoWE1XS3lIX0FVWnh5RlY5T1VHT3VOdk9CNjNUWWs1UnZvaU5Ld25pcEF0Z1lvaXM2Y0dBRVVYV2R4bkRTWDA3ZWgyUTdHUnJBLVgtWDZqQnV3RW9oc1R3ODBvR0QtM1owdkhEM1ZsWlI5NXd5VnlxbFlaUGhmWU1WMjlfRUkwcnR3QW9pbWgtdEhDYWhpYWtBVXRmUFZWNkVrbWxQUVI5SVZ2N0V6anp3?oc=5
+  > San Diego City Council extends data center moratorium to protect resources, plan development cbs8.com
+- **Augusta Township residents demand data center moratorium after developer behind Google facility confirms interest - Planet Detroit** (news; sustainability) — Planet Detroit, 2026-12-09T04:13:32Z  
+  https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmVKM2pRS3VLZUdUeDNhWUN1cWx6OWZYT3U1TGVaMlJYRVExYUJfaTdzeTFYa1kwbG4wbUQ5eDVZMFAyY2hSV3RjWXZwRlNKR25QeWpPNTE5eElmelc2TWY4eVRTbG5hNHhnbE1UT0FBeE5pUDk1UUFWN2Z5b1V3Q0FlaVB1alpyLVE?oc=5
+  > Augusta Township residents demand data center moratorium after developer behind Google facility confirms interest Planet Detroit
+- **Elk Grove weighs 18-month data center moratorium as developers eye giant AI projects - Sacramento Bee** (news; sustainability) — Sacramento Bee, 2026-12-07T23:28:00Z  
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE1abzlmRWxhd1BJMm1nUExiVWp5NktFamF1TWtuUmMteVUyM2daZnhjUDhfbGdNUldYNTh4MTEzQVhEb0hoZWs2UE96OURBQWZJa3kxRmVKSm53bnZjNUh2Z3RmdXNheEEwUXfSAWpBVV95cUxQLTlsZmhuc1NLM3BrSE5CdnBiRzU3Qkp1Q0t5YUlaVy1PWDJPRUYzNE51ZDRwbHktMjd5NzBHVTNMQXZpUmlPbmVjTmtLZE9LbHZ5eWdOdkVrVko3X3AyRWJPa1NEQllfOVhR?oc=5
+  > Elk Grove weighs 18-month data center moratorium as developers eye giant AI projects Sacramento Bee
+- **Fayetteville City Council votes “Yes” to data center moratorium - Greater Fayetteville Business Journal** (news; sustainability) — Greater Fayetteville Business Journal, 2026-12-08T21:11:28Z  
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1FHUG5nRUF2TzRVZDlPYkd1ZXJ2cmV2NWVBa1ZHWWpmdkhTNGRkYURtWFRTT3dMcGp3LWliY3VBRU1sYkdaVE9EMk1kaUp4X1hSSFkwUkx2WmRGNWFLYWNUN2NPX2ItaXMxaWU0UWhsZmFyY3J6UkVZVjdQYVpyUVM1ZkZDQk1rWU0wME9GSk1OaXQ4REFERXY4UWN5eWxrMGlGbncxNFJNZHNSUlBrcGpZWE1LQQ?oc=5
+  > Fayetteville City Council votes “Yes” to data center moratorium Greater Fayetteville Business Journal
+- **As data center moratoriums expire, some Metro Detroit cities hit pause again - Belleville News-Democrat** (news; sustainability) — Belleville News-Democrat, 2026-11-22T08:00:00Z  
+  https://news.google.com/rss/articles/CBMid0FVX3lxTE9MT1AwQmVXQ0VIVm83SHZKMkNDY0RVcDFlOVctcF92b0RQZ2h6NW5vNG11Z2pIVkQtZTFsN0R2azlaRjhtRzBYdnpqR3Blb093VlNtRkkyMWdrNlpTdHdkRzJ4Y2NwNXFEeDZsQXhZODFBdWM1V0tR?oc=5
+  > As data center moratoriums expire, some Metro Detroit cities hit pause again Belleville News-Democrat
+- **Raleigh weighs new rules for data centers as moratorium expiration looms - WRAL** (news; sustainability) — WRAL, 2026-12-09T20:57:15Z  
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0czWkItQVdYdldFLWdBWWVKbVNkMGh0QXk0OTBXMWMzNVdGeUJVcXBGaGlPRzhFYmg0ZDlld3VBWkNZcy1teFpnM1FrU3NjdkI4ellYWllvZHRPN0JiVnpET0J3NTRZNFZPaGVKWkFLMDdyVFlpOENGYV8wY0FrQmNrNDE1clk5QkFiSlZmdnowWGczQWc?oc=5
+  > Raleigh weighs new rules for data centers as moratorium expiration looms WRAL
+- **Aurora approves data center moratorium, Vantage abandons location - The Business Journals** (news; sustainability) — The Business Journals, 2026-11-24T08:00:00Z  
+  https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkhIVVZtakZ5SEUzeEIwWjhEeTNnSEVGTFY0QTJnMzYxOUx5SEd0eHZ3U2tkT09HZWlqQ21sNUJaVHFQMDNqdTlXRVoxd05IUmFiMXZvRWxsQUZtZjlWSVgwVTVZUldnN0NXb2hrVUJkSVExbk1lbjJfQnRBU05jOWdHVWNVWExuMWV6UHVCUkEyZVVXRlg3eXhiZzZOSEtZYTFz?oc=5
+  > Aurora approves data center moratorium, Vantage abandons location The Business Journals
+- **Halifax County moratorium on future data centers in effect - RRSpin** (news; sustainability) — RRSpin, 2026-12-09T16:09:06Z  
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEZMQ3dqMExpQ2VKdzBpbFZtalpxVzN0ck52Y2ZuWWFsMHM0RFI3NmdfYlVXZndnRExIRHRUdE9SdE1kUlo4aVVUYXptTktnT1lFMXFBWWMtVjRCT0Y0aFhFSkpCZndFY1ctRVBua0prM2lLa2d4alJpM2xzanNFUlNfbEpzeGhTc0NwbWVqb2otTDFqa1VEVw?oc=5
+  > Halifax County moratorium on future data centers in effect RRSpin
+- **St. Cloud City Council agrees to hearing on data center moratorium - Bradenton Herald** (news; sustainability) — Bradenton Herald, 2026-12-08T18:19:00Z  
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBvMFltWV83VmhIT1ZuY3BLUFRFaW10VTVvWnR1dkJ2cGtaZUVWbDFqd0FueFFaTEJTVzI2WnVGTVlqZjVFbHN2dUVTTDJOOEJJcFBWWjhkUWM3Qml6NDlfUjdNUDBNQjVTM2FMN1Y3RzRQemhjbk5zRDRWLXNuNFE?oc=5
+  > St. Cloud City Council agrees to hearing on data center moratorium Bradenton Herald
+- **St. Cloud City Council agrees to hearing on data center moratorium - Miami Herald** (news; sustainability) — Miami Herald, 2026-12-08T18:19:00Z  
+  https://news.google.com/rss/articles/CBMiggFBVV95cUxNSEpadlFVVGpTampMVlBjc2FEVlBjV0FLMEs0ZHpVeFo5Zk9zODdGSUROS0VTN1Z3OVZIME5YbmtWQjNSWVNjOThCemdNT2o4MDZ2anZHY0RnZHI5eUljVzZuQzFPbGpmci1weUFORVFKT1ctVUtuOW5TY2c3cjl1emNn?oc=5
+  > St. Cloud City Council agrees to hearing on data center moratorium Miami Herald
+- **St. Mary’s to Take Up Data Center Moratorium Tuesday - The Southern Maryland Chronicle** (news; sustainability) — The Southern Maryland Chronicle, 2026-12-07T19:00:00Z  
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTBTYkRyazh6ZDNEZ2pHcVR2YktNdnFRMXhRR2ZLR0hfV1pQOEdtN0pzZm04QmhZTmM2Tks0Si1lb293MnhvZzlPNnVuYkFqUU8yVzVwY1NYMHJFTkJvMWlBdjhxcW5Idm9JWTlvck02ZnhGd3JKNG5GZjdhV2ozTHd6YW9vSVRKNnh4VGdLX0w5S1VDQ2tjNHNNeTJUOGxuR2ZhTGZOYw?oc=5
+  > St. Mary’s to Take Up Data Center Moratorium Tuesday The Southern Maryland Chronicle
+- **Sutton Select Board set to vote on one-year data center moratorium - The Gardner News** (news; sustainability) — The Gardner News, 2026-12-08T23:18:00Z  
+  https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUjNYcWQxMkNGa2pUNHdhaG5yV2JOQm15X0VJUHp2TU1kRDJxREJ1RFhuQ3BULW4tZGYwVkRxYmNJVnF3NVRiay1JMUgwYjNkR2ZSbkRKR3kzcllGdDZIWkszeUpLellVbkxIZWNPN0NUQ0I5cjY0ZkxfcDhQb1Flb3dRZGl3UmxCOGVkMWZkcTBKd1Q4WXJ2QXBTcEhkOTRFWlBTSFhfaW5tZ1NVdWdDVEZNSXVNaEFQelRrMXczSGlEY2Y0R1hNc3BuWFdXTEJOSUh0dw?oc=5
+  > Sutton Select Board set to vote on one-year data center moratorium The Gardner News
+- **Duluth to consider data center moratorium - Duluth News Tribune** (news; sustainability) — Duluth News Tribune, 2026-12-08T03:00:56Z  
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnR4STByU09DMGxQX0tJQ2F4akRENXRlbktiV2xLSU9hNHMxNGtxSnVXdmY3UHFSelFKSVVNSm1JUjkzRzFKUXIxaGdDOG5vZmk2OWNDdzdlSnFWYVJIX1NTaWNsOGJzN21wT2xlc3J1azhseGZ2UnF1T3BocXlIX3pwbHF1OVBaLVRQSkRtVQ?oc=5
+  > Duluth to consider data center moratorium Duluth News Tribune
+- **Sutton eyes moratorium on data centers after Kraft Group proposal for campus of 10 - MassLive.com** (draft; sustainability) — MassLive.com, 2026-12-08T19:17:00Z  
+  https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlR6czFDN2gyU04wY00yMFhuVjRucFZxLUpWMlk3ckstUXR1MkUybGZvU0ZWSnZPTFRFX0JCX2hBVDRRNkNNamgxeVhDLVpkbzZMR3BZNno0RHI4al9YdTB4cl8tQldFQW1PQ0JZMlZjQ3hqeUJFMFVwUldxMUlhbHVSdXVXWlY4ajdOb2dkNlU3ZkN2RmtlMUJZVm92RDAtblJmcDVTLXo1S2JNekNvMkNMM01pUVVnVkZ6Y01HWmo3ZDZRWDNaOHM1NVQ?oc=5
+  > Sutton eyes moratorium on data centers after Kraft Group proposal for campus of 10 MassLive.com
+- **Advocates urge Hochul to strengthen data center protections, expand moratorium - WBNG** (news; sustainability) — WBNG, 2026-12-10T21:16:00Z  
+  https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlYRUc1QUg0bkxoYW9jdm52ZDN2WldKZVpoenlaZkxJVkszSWcxTHh0VTdiak9HNHVpMU9QWHh3UG9lekFBNGIxaEVUbjJwcFZwVXZCdkRsbHR3YXhHSGVTYVBrYXZhYzhISndITG9rOXhuSVIwR1E3YXJTb3h0eFBwaWVFQ1VZUjgtRVhLcVJoVm4wanhVY3hzTllKZ09ZWUlaM0F1WWdJZlU?oc=5
+  > Advocates urge Hochul to strengthen data center protections, expand moratorium WBNG
+- **Cromwell to hold public hearing on proposed data center moratorium - FOX Carolina News** (news; sustainability) — FOX Carolina News, 2026-12-03T11:03:00Z  
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnZTcXBiLUxXV29ReFZ3cHYzLUlUVlN0T3NpcW01TEZCM0JVUFNHaThBbWV1RjBYTDI2SkJ6RFY5cUYxdHphOGhsd3FmZ0p2c1RMc1c5Q0FyZTk2MUxxc2V3cnJFOGI3UzhkMW5MNkdZVWVGSUdjSnpFaV9nQm5yUV85M0RWNkhDSDd5TmNzOFlhT21JUmMtaXBpclg3VzFBa0pRRTlSaHJIUQ?oc=5
+  > Cromwell to hold public hearing on proposed data center moratorium FOX Carolina News
+- **Sutton selectmen vote for 19-month moratorium on data centers as $16B Kraft Group proposal looms - MassLive** (draft; sustainability) — MassLive, 2026-12-09T02:14:00Z  
+  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaXJKeG56QUJNMmZNUlczdnVpN3BMcTdzN0dHVmdXTldwbHBYVjJaZ0xkaGxYREhxU2hxLUl5ZDhTeTZ4aUNnNmFEY0NYMUktbXlPWWVLbFdhZkNYWlFCcWl0WG5QeEZMVHByY2toYXI2X2VrV0xudXBPWmdLNzkxNU9UVThDZWtCMjBVQ19oUnJFM2ZYSVZMcU5PVEZHT1NUbWlIbkpyd0NEcW13Sk9Od0pkX3V1aVpLUG5uVEdqX08?oc=5
+  > Sutton selectmen vote for 19-month moratorium on data centers as $16B Kraft Group proposal looms MassLive
+- **East Hants committee calls for moratorium on data centres - - The Laker** (news; sustainability) — The Laker, 2026-11-23T08:00:00Z  
+  https://news.google.com/rss/articles/CBMihAFBVV95cUxNQy1hQTVWUkxUQ21NODgwaHdtM1E0QVpFNU5xNjRwS21KZm5jWmd3RzdaVDJZblN5U0hWYXJKaWRQZm83MmxqZG1qeDJ5VlFNYkE2UmduYTNFR25LekhuZENJai1TNU9ndnFpODBYMThpNG1sUEY3YW5aX0FXQzFydjJSUWE?oc=5
+  > East Hants committee calls for moratorium on data centres - The Laker
+- **Illinois advocates rally at Capitol, urge passage of POWER Act to regulate data centers - The Chicago Reporter** (news; general) — The Chicago Reporter, 2026-12-10T16:00:00Z  
+  https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWgxS1FvZ05odHdFMmFCMVZiUHlsSVBaYU8yM1I0OEZCYldvT3pQTThmRHdCYkhoXzVneTlqS2xlSnJiRmp3S3lBbHExQnM0REtpSTVCQU13X0tOSk82VWNQTUlNWmFpWTBvLU9oZzZEaFZROVlqRExJNXYzUm1sTFY4b0c1UFp5ZmFvaHk3bGdrUnlTeE1kazdNT3Z5c2dwaUlhMGVEdkZaUmMzZmh4Tl94V1lMTVUyUDJN?oc=5
+  > Illinois advocates rally at Capitol, urge passage of POWER Act to regulate data centers The Chicago Reporter
+- **BAAJA Explained: What the 2026 Permitting Law Changes for Energy Projects and Data Centers - Environment+Energy Leader** (news; general) — Environment+Energy Leader, 2026-12-03T20:07:00Z  
+  https://news.google.com/rss/articles/CBMiekFVX3lxTE96QVBCUkU2a2JHcjVGS2MtbGc4bk9QRnNqR2RNRTFJSDg3dmJpMUg5RDZIUWNGYXI4UVFOQV8zVXVJeDNkcG80amNGYW54SXBRNkFjMHNsaDBFOFI5OFpkS3pSZXlrZ3dpSkpBRmdWTWIzS2ZDMzU1RUl3?oc=5
+  > BAAJA Explained: What the 2026 Permitting Law Changes for Energy Projects and Data Centers Environment+Energy Leader
+- **La aprobación del decreto de centros de datos reduce la incertidumbre normativa para Merlin, según Jefferies - PressDigital** (news; general; original in es, untranslated) — PressDigital, 2026-11-23T08:00:00Z  
+  https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXlWQzJzZlJfVHprMHlTUnpocnVEVVJkVExBMGprdF8zMFV3TDZ6SG00T3p5MzhNRVNrT3FsZWp2QnZvcEhELTdRVjk4VEVBX2Z0ekN5MFZzczBrZWcwUnRPcjQ5cUZ1SmJiOUEtQXJwQ2ZMWnlHeVI4ekVpTGQ4N1k4MG9YUXZEaUcwU1RDaG90V3JsQWNLUEhreDNLN0V4N1VUQ05vcEp1bGdEQXU2eVJSWUZ4aks3RjlOUzYyaFRqOGIxeFhvci1JVzU2dDNHeW5zY0pOU29rU2hONU5aX3Y1QlJJUQ?oc=5
+  > La aprobación del decreto de centros de datos reduce la incertidumbre normativa para Merlin, según Jefferies PressDigital
+- **Aragón recurrirá ante el Tribunal Supremo el decreto que pone en riesgo centros de datos como el de La Puebla de Híjar - La Comarca** (news; sustainability; original in es, untranslated) — La Comarca, 2026-11-26T08:00:00Z  
+  https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWdPNlhOLWo1OXFrUmVlUjBzQzNURjFteGYyNmRsdHlWbnFfaWpOcEVOclZvTnpvYThLN2lhR1Aybnd6ZENnWWZlU1l1WFp2ZEpXdlNqVDNqbDc0WWVJX0pJOGhDRGN4R0VFUzFUWF9GUlB4cG5ONExtZVM1SE9qaDFuVlBBSU96bjJ6RENHQ0dBbXpOdGZnZzc2ejBfYURlcUg2Rm5OTXZSUTBTcWlXTlpiQVfSAboBQVVfeXFMUERLT2pNSmVtbUdfLXR4QVEtbktTRUwxOWU0S2pYN2dOdk50a2llVWw1eE9taFU0eGxwbkdUR2h2NDVsUlIzSk9fd3lPeHI4NDZYUFpJbEFvdklWTEZEa0g4Wjl1cGdEc09MOHVuZlNMOG55WGtlSmd5T1hTUUN0cVdueUhCX0lrOG1reDkzVjdfR1hTMUJpMjBxeEtsMmh2UXg1X1JvU1Job01hZFV6b3A2TVBsTlduLWt3?oc=5
+  > Aragón recurrirá ante el Tribunal Supremo el decreto que pone en riesgo centros de datos como el de La Puebla de Híjar La Comarca
+- **Hawley stelt voor projecten voor AI-datacenters onder voorwaarden een jaar stil te leggen - Unite.AI** (news; general; original in nl, untranslated) — Unite.AI, 2026-12-09T21:09:02Z  
+  https://news.google.com/rss/articles/CBMimgFBVV95cUxQWi1KRExmcFRvN3RZeG1ZcGg2VE1OSU5Icmo4Z0w5Q0pJcDJFYnFmdFJab0ZRTkczTDZyQzRMU0JneGZVbWNVZUNPUHJiZjdlUWFSMUlhTEZUSl96R1VqUy0zMEZzQU9BYnY3OU5yajBsSTZXd2gwY0dWVzFMNUpBR09mNlpjX2lfd1hEUUxxd3VsX3l3ZURnQzB3?oc=5
+  > Hawley stelt voor projecten voor AI-datacenters onder voorwaarden een jaar stil te leggen Unite.AI
 
 ### Spain
 
-- **Spain approves new framework for data centers and conditions grid access on 80% renewables - Energía Estratégica** (news; sustainability) — Energía Estratégica, 2026-11-21T08:00:00Z  
-  https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWldqTUhBNTVLZkJTNHRBVkU4a0xPSXFNMldzaDVxTDhGQnN0WFhrSDJVRjRHOEg1X2tJZEd1VXRHTnBBc0VyNENIWTktR3l2S3VCWkJFV0FJZ2s4eHBuclhyRm1FeVhwUEZWWV9GdTdkcTVMWjlVOFR4Z3JQUW41M1RJZlRSZ21PUHBIdXAyV1hpemxSWXlpWFhvRkFQZGRzakhvVXd1MGdEeTRpME4zY19tamNfMjVIczNFUFJvNmJWUC1vbDVEcnVIMWxyUmROM295MU5KN1h5bUtHbndpbXN2NlBieHBoZGdaa01OMHVJeFNjeUE?oc=5
-  > Spain approves new framework for data centers and conditions grid access on 80% renewables Energía Estratégica
-- **España establece nuevos requisitos de sostenibilidad y seguridad para los centros de datos - Diario Jurídico** (news; security-resilience, sustainability; original in es, untranslated) — Diario Jurídico, 2026-11-21T08:00:00Z  
-  https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmhWeVdKM215cXppYlNQdEwyZ1RObV9SaHNaYmpuS1d5Nl9UMUlMTmwwV092X1FUdUpsNUhUbG92WWhnSUY5NUdwNnhkckI0UUlBS1lsTHQ1Mzh5THVqS0RJaDN3SV92WUhnZzk2TXBlc2FuQzAyajY3VC1NenZLYUJfbnFOdzdVck91SEdfZzRoZ1dvRHlZVzZPWVdPc0hRY0xQTENPTzRpUFpDREtYNGtYN0RvRmNBZ2pNZXVJYW9idmg1YmNlcUk3aktBc3hYYjV4anBtZUdvbFp2SGF30gHkAUFVX3lxTFA4R0ZUcGNrSXUzVW5YQnBIY1MzZkNkTGp1Z1RSX29KLWRXM2hTNkxBT3VYSTJDdE1mYk1vbDhsZmprTHh4OHlaNjNka19PeFkzbHcyeC00LXZqMThjWTlvVmQ2blY5WFZpQzRQZHhwZjBpS1BZYmFwOFZEZktkdnJsNmxRU0Y0azU4M2liZVpaY0xBUUt3UmhSN09vLTJUVmUzdkN3bjNLaWpSUHhwNm81WE1jUHZDTDJvMTRhV1NPNXpLU0E2S2ZVOFlSaHdTNmVKOERQeUpFLUFnbW9SdDg2VzZFYQ?oc=5
-  > España establece nuevos requisitos de sostenibilidad y seguridad para los centros de datos Diario Jurídico
-- **El BOE publica el real decreto que regula requisitos actualizados para centros de datos en España - Uruguay Al Día** (enacted; general; original in es, untranslated) — Uruguay Al Día, 2026-11-21T08:00:00Z  
-  https://news.google.com/rss/articles/CBMixAFBVV95cUxNNnN0UmhTX0tjX2t1VHhHYkdELUpuekJKSzVIZWN2bnB2REFQVlRLNW12b25UVkFFWWtGa2tiM2VUVDlXRDJqSnVISVFrTHBPMlJtaHM1TVlxRlk1ODhxNXlGU1ZWNDdhWURpNUR1cHZRN1F5cTlXY20yc3haNFZaUWNiTWR0dDRvVmw0X1RrSnY2b0RLNVZiTGRULWJ2VmxpZHo5cllnMHV4ZGxCbk1zc1VzTWpfTUgtdldxWUlFblZFTm0t?oc=5
-  > El BOE publica el real decreto que regula requisitos actualizados para centros de datos en España Uruguay Al Día
-- **El Real Decreto de centros de datos impone condiciones "inasumibles para cualquier proyecto", dice el Ejecutivo aragonés - Europa Press** (enacted; general; original in es, untranslated) — Europa Press, 2026-11-20T08:00:00Z  
-  https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMkFISEt6clRtVEkyazRpZ2VYQTQtQjBzU1pYYllROXlWZVR3eWJsT21ITjhSb0NQemJiUjJjUWUzS0N1WTdVdmJWYktYYlZ4T0YxSkRLaDNRWURhWnlSdjdqbjYzQWxfOENWSWkxbmVkWkp3cEx1WFNoeW40UzdGTUJRSTJGZ2RpQ280MUVjTFlLbFgxV21oV1Q2dkFqSU41VGR3VWgyeWl1UUZURFV2RXotSkxqaWpHX3ZWSUZjNmR5YjREdTBMTE1JMlZfRHIxbzdsbWhZa2VXTDVLVnVORHl4MlZpcG9uQmdoaW9IVUhHREx3?oc=5
-  > El Real Decreto de centros de datos impone condiciones "inasumibles para cualquier proyecto", dice el Ejecutivo aragonés Europa Press
-- **Aragón recurrirá ante el TS el real decreto de centros de datos - El Diario Vasco** (enacted; general; original in es, untranslated) — El Diario Vasco, 2026-11-26T14:35:11Z  
-  https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXdzTzRMdmlwRDlZeDdtd1BiMWhWVEs0R2dwbDVoMFlIZ09QV3pDeC1adk81b3JaM3BsM3NjcUpLU2lpUHN0MmMxTWVfQXAyYnhORWNnNVJxNjVLMVNfVlJ0TjRqMXAzMG5vRFVic2xGWUpCdVN6aFZxeFNlSlNyYl9YZTNIZ2Fxa0VNVGdfSFlSTnotbzg0ZjVaQUE3RGVwdVpBQVdEV3g5QdIBrwFBVV95cUxNN09WbVRXNVA3MHJnTXpRd3ZhazVGc2d4R0dDYU4yVlVDYmhlN2MtZm1NTmpBbVBlNjdwbEZOR3ZJWHVKMWtjVzBaaHhWeXpSQmxDTnhSZlRENjdSWDByZFlsVkFwNTlYVWZONWNMUTh0NU9tc1ptT01Zbms4M0lWOGV3cGp2S2hJbmlQN1kwMUo3TjF3NC1ja2QxNVoxdXhQMVJoYkJMRDljZlQtdEY4?oc=5
-  > Aragón recurrirá ante el TS el real decreto de centros de datos El Diario Vasco
-- **Aragón recurrirá ante el TS el real decreto de centros de datos por el "grave riesgo" que supone para las inversiones - Europa Press** (enacted; general; original in es, untranslated) — Europa Press, 2026-11-26T11:44:19Z  
-  https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNjhlVXV5eDNWSnMwWXRsRGF0dWVLRVdVUFo2NGRuM2Zla2Vpa3RDS2FTWGk1bndQbDkyQjdFQ1B3Vlp6VVp5ZHc5WEJRbmJTcWE4WExNSjdTd3YteGZ5Q1lRRTVUeUV2bnFjcnFMZFJzVWlqUmtkQnJ2VXM2LWFfWEY1WndsS2Y3NXEyRWJYZHVMQ3BFaWhHbnEwV0NvTWFWazVRSENHVTJremd6d1FrRms2QUp5cjhmbWNYN0dtVVNGU3B6RHZNaF9nVEQ2MkJNeVh4Q2RPQQ?oc=5
-  > Aragón recurrirá ante el TS el real decreto de centros de datos por el "grave riesgo" que supone para las inversiones Europa Press
-- **Ecologistas en Acción celebra la aprobación del Real Decreto sobre centros de datos - Tercera Información** (enacted; general; original in es, untranslated) — Tercera Información, 2026-11-20T12:35:50Z  
-  https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSFFaamt5eHU4S0M1dFItZVZDNjkwb01rOFZXWDVqWHc5WWJJRVhDWHZtNk94ZGludzYzWm54NlFOR0Z3UzJQQ29HWTl6UG1HQWhoVl9GMFV2ZGlNb2Y2bl9UMnlYWU9yRGhzUm1oUkxTUnl5VXI2bWctVEE4TmNqRHFnU2JlU0d0RjFMVmpCcU9ZZ012V091N29TS1pvZEZSWEJ1ZlJkYl9wSFk1M1BTaV9ac3d3VGNTM1Q5S2FLbjhjQnRvcHpTeWdjMlNTdUwtN0hDM2JZSE42VjV1TUlVVVJvWQ?oc=5
-  > Ecologistas en Acción celebra la aprobación del Real Decreto sobre centros de datos Tercera Información
-- **La Junta rechaza el real decreto que regula los centros de datos con condiciones que "perjudican" proyectos en la región - Europa Press** (enacted; general; original in es, untranslated) — Europa Press, 2026-11-20T16:08:24Z  
-  https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb3JBUUZrT19LQXY1RmVncGhmV3k0MXpWRFhhUjQ1UEl0Yy1Mc3J5LVgwQTFEa3hOeWUxQ3hzZnBxVHJ3OUZTTXlENW10Z3Y4RlRKSDFSNmRIeXNIT3o3dWNiUTZhVzZSSWd0Tm9kd1BNNW9VRVRJMTJ1c2hqOXIwTHQ5TGtEZER0UEFleGltWnR5RzVfa3BWRlVjcmZweHNiVktGVWNZUG1DZnZSVUdld0xGY1RmSk9EcDVRb2VPWnFhNE1UdS0xUDhhazVCMDNhWll4VnpodXpVeE1SX1ZmQmxlZHg2NmJHa2c?oc=5
-  > La Junta rechaza el real decreto que regula los centros de datos con condiciones que "perjudican" proyectos en la región Europa Press
+- **Data Centre Grid Connection: Royal Decree 1032/2026 | Energy, Regulatory & Public Law | Fieldfisher España - Fieldfisher** (news; sustainability) — Fieldfisher, 2026-11-23T08:00:00Z  
+  https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUd5eHlYOFVsclEwOVJsenhCbV9CS0c0TFItd1BsRm0tWTBZcU9GelJpeHllaUlNbkhmMG1RYzFRNzZqMTc2TFZFYjkycE1tMTNrS3VjRkItZ19jenZCWFJlM1B4bXgtZjZVS0JwZEtQejVTbFQzRXg5ZHV4UUp3ZUF0QU5Ed216RTBQcUI5bjhVVTJK?oc=5
+  > Data Centre Grid Connection: Royal Decree 1032/2026 | Energy, Regulatory & Public Law | Fieldfisher España Fieldfisher
+- **Centros de datos: conexión a la red y RD 1032/2026 | Energy, Regulatory & Public Law | Fieldfisher España - Fieldfisher** (news; general; original in es, untranslated) — Fieldfisher, 2026-11-23T14:57:57Z  
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXVqUnlzd1E3UEtmdU9QZ0lkbDVOUVRFcWVHd2tIYlA5cnYtbTl3cmNKSERIUU1nZ2hSMWRsUDRnOGFnMDFodG9RcUZSQXU3WW9ZSGstdmVsajQySjBqYkszOTlncXZsRjRkZTh5WVJzWjNFc3YyVHVuNFAtdGZmdi1ZQUJyV2I5dFZVNmxYb3FzUQ?oc=5
+  > Centros de datos: conexión a la red y RD 1032/2026 | Energy, Regulatory & Public Law | Fieldfisher España Fieldfisher
+- **Madrid y Aragón reiteran que el PP derogará el real decreto de centros de datos si llega al Gobierno - El Periódico de la Energía** (enacted; general; original in es, untranslated) — El Periódico de la Energía, 2026-11-23T20:56:23Z  
+  https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaTk4MVBKa25Edk5DN1FOZmk2WkZfS1ppWVZyU1A1LVo4YmdQellnUEw0b3hOR25tUlZuMGJBUE9BVURvcEwxRmZaYXctU0NselE0RTJ4R0hLLXpRUHdQUENfVl9Fd0x3Qm5DclBUcW9jZlBIdXVjczcyZXVjNHZOUGo0d054YTBUbWVlX3Nqd3lPR0NYZnQzTkx5MTJNbFpVSTlQVzV5NmxrdGM5TlRsLVJuN2I4dU1DbzhZUzJkaEdWSGhYcjZXLUxSR0xDNUdfblE?oc=5
+  > Madrid y Aragón reiteran que el PP derogará el real decreto de centros de datos si llega al Gobierno El Periódico de la Energía
+- **Alberto Nadal (PP) promete derogar "inmediatamente" el Real Decreto de centros de datos si gobierna Feijóo - Europa Press** (enacted; general; original in es, untranslated) — Europa Press, 2026-11-24T08:00:00Z  
+  https://news.google.com/rss/articles/CBMi6wFBVV95cUxPakNscjQzNi16YkpuM0ozdmpPZHhjTDRuMkY2eFQydGZBcXoyT2hJSWJ0VTE1VmJOaFo5d2xlbUlCZUFxc0FnVkdkaEpEWTFBSTg1UkJ2dFBrd0gzRkl0X0kyV1B0Z05pSWNQX0ZLMlZGdDhRc0VjSTNLZ2RjNXdReVU5M2VMTDNZOWVoSEZlZE1vRWU4T0tGTG95VUdxZmVfdFdRRHlkX2xnZzNDa3BPT3g3UGlkZ2MwNERpNEFXWWpnbGNxWXFUUFhLeUY4S3piQlRqY2pMZ29feVBicW1JTFZFT1djaldKSjBn?oc=5
+  > Alberto Nadal (PP) promete derogar "inmediatamente" el Real Decreto de centros de datos si gobierna Feijóo Europa Press
+- **Aragón recurrirá ante el TS el real decreto de centros de datos - Salamancahoy** (enacted; general; original in es, untranslated) — Salamancahoy, 2026-11-26T08:00:00Z  
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYjlVS0p0Qi1zR2I0eS1vdnVOakE1MXREWThIN1E2MFBrOVRZbHdJM0twazI0YzRWRXI0VDUxcVRWSFMyVm54RXBuY2FGUWlvV3pQcnBPMHdEQldkRjhneFBUZ0RjX0dUUDVybnlyYXBUTDFwVWx5LUNDTkFmTS0yWl8xUHMwOHpyMmU4OFBaSnZoOVEyc0d6YW9Fd3RYbGZRMk5JX2NHVkJ1UdIBrwFBVV95cUxQN0pXRk1RUzFYODQ5SFpjaW04dHkwLTc1QmxNVjFfLVpzMWpUM2VQZ1VNS2VhNW1PQkY3QWVhcE05QzdqWUhMa2t2bVRRdWdXbHhZcU9uRWx3WGZlMmtqbVNuUWFORTM5ZTU4VHl3anpIMU9icTFXeG5aYS1mMThmeTJfY3lmcC03YWUzNzNUTUM3N3gxdHcxeWUxVzUyTkdkS2NzOFlWcE1iZS15ellN?oc=5
+  > Aragón recurrirá ante el TS el real decreto de centros de datos Salamancahoy
+- **El Gobierno de Aragón recurrirá el Real Decreto de centros de datos porque "va contra las inversiones" y el empleo - Ultima Hora** (enacted; general; original in es, untranslated) — Ultima Hora, 2026-11-20T08:00:00Z  
+  https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNm43QlZ1eEhnN1cwa3BjQU5kWUNXZ0NTb2FXLUhXUVVzckpxS3JCa19yZlhqTE1FNS1ZVmwxWkdlNWlEUlNxOTA1bXAyMU9aS1lhZHd4MUt3aWhvRWEzR1F6QnNpcDk1MldTaHNXWlE3QTBKY0Q0MnlyZFdRWmVsQWNFWTFZa1ZUeDZIN1FsYlNUajNjbDlKSDREem8xQUNNU1ZsNXpQaTV3enhjSklvSkQ1bnU0VmNMQ3ZRbzdNenY0M0dpSmhwU3d4ZkVMblJPUklQdTdOQXZPMUpjNDdSS1NoVFpPT1NKNElxNQ?oc=5
+  > El Gobierno de Aragón recurrirá el Real Decreto de centros de datos porque "va contra las inversiones" y el empleo Ultima Hora
 
 ### United States
 
-- **Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center** (news; sustainability) — www.datacenterdynamics.com, 2026-12-07T15:15:28Z  
-  https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/
-  > Plans for 300MW data center now up in the air
-- **Ferguson Backs Data Center Regulations, Advocates Push Moratorium - The Urbanist** (news; sustainability; original in la, untranslated) — The Urbanist, 2026-12-04T22:27:17Z  
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHE0dWt5aW9iSHBIVkhVTzJBT2w3REZRcHR6Zm5tc2V1OEFhajRJSHlXeUUwOThaQW9oZ2Q4OG9DM0tqN3pkN29FVDlUTS1leHRZbXpMeXoxOEZtUThYazhmaDhrM2xvVkNkRTF0ZEUybFY4M1BqSkNUSFI2MmpCTENOM3ZBU3FQZTRicGtsM0lFa3R5c2tnOQ?oc=5
-  > Ferguson Backs Data Center Regulations, Advocates Push Moratorium The Urbanist
-- **Texas Restarts Data Center Air Permits as SpaceX's $24 Billion Starbase Project Clears Hurdle - BigGo Finance** (news; general) — BigGo Finance, 2026-11-18T08:00:00Z  
-  https://news.google.com/rss/articles/CBMidkFVX3lxTFAzdVNhLWEtRUg5bWJldVFwaENad2hVUjlvMG1YdlpEaE0zdnptaGhzbmNob01aUEk1VmN4UlZVNi1VRURXckVHRS16c2lBam1qTmVzc2xXc0RNOWYyQjFjc2tUSi1sOG5Vd3hIUnZmYWdoZW9DTnc?oc=5
-  > Texas Restarts Data Center Air Permits as SpaceX's $24 Billion Starbase Project Clears Hurdle BigGo Finance
-- **New policies to regulate Utah data centers unveiled by lawmakers | KOAl - Price,UT - Castle Country Radio** (news; general) — Castle Country Radio, 2026-11-19T08:00:00Z  
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkwxYUsyRVRVZHoxcFJvNzhJUnU5QmREblo0LUgxYzJpUFBVb3BTVDBRNmZGZHRmblB2bW0xNk9ZU2tNVlhWdWduZkVGZlJXeHNsY3pvNWNDUlg1NmRJUjR3b3NuZ2xZVDhBNi1kcy1scEpyWVpVWEJiUVZfM1dhY1ZBQkJBTTJ4M0thQnJIb1dSYUI1Nk1wWHNMUXlrSE9ZQ0NJZHNDeWRaTnpIQ3FkQg?oc=5
-  > New policies to regulate Utah data centers unveiled by lawmakers | KOAl - Price,UT Castle Country Radio
-
-### Thailand
-
-- **Thailand Introduces a New Regulatory Framework for Data Centers: Minimum Standards, Investment Screening and Environmental Compliance - Lexology** (guidance; sustainability) — Lexology, 2026-11-12T08:00:00Z  
-  https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVm80VENVeEJFM0twOHdDZkxyOGF4aUkxOHppdzY0VzVZLWo3MlRKRUJhZEVXN3RzeVN4VDc2ZWlPbERVUy1oNjI0bGRqUjNuOVNfc0wtUENackZ0dHJ5R1E5aV9GdVFRRGFkVzlsdE9xRGZLZEFKZFNmN3lNWDBDZUE5Mk1GcXMxelUw?oc=5
-  > Thailand Introduces a New Regulatory Framework for Data Centers: Minimum Standards, Investment Screening and Environmental Compliance Lexology
-- **Thailand Overhauls Its Data Center Regulatory Framework - Legal 500** (news; general) — Legal 500, 2026-12-05T05:56:06Z  
-  https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnhzSHJXbExIRlotWGl2bnF3SDB1ZTNTTlVlYkJGQzJvSUpCQ2c4U0pIQk9CM2RFYVE0bDZBUDVWc1dCUkxPdTJrQ3Fubzl6blZ6WkdvZmpyWEZia1llRUNVUjRXSVV4VzBkelFaMHNMdFJlM0pDMFFFZTh0QVJ5Tko4SXFBU3R5SmJ4X1Nnd1A1STR4VFIySVBycF9xSU5PbDdpeGtHN1hZR0hZdGJ4YTM4LTJxdUs3TXdKcnFyRlhydGNnZlc1Q3hreXp6OTQ?oc=5
-  > Thailand Overhauls Its Data Center Regulatory Framework Legal 500
-
-### Ireland
-
-- **Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center** (news; sustainability) — www.datacenterdynamics.com, 2026-12-07T15:15:28Z  
-  https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/
-  > Plans for 300MW data center now up in the air
-
-### Norway
-
-- **Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center** (news; sustainability) — www.datacenterdynamics.com, 2026-12-07T15:15:28Z  
-  https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/
-  > Plans for 300MW data center now up in the air
+- **Scotland opens consultation on rules to limit large-scale data centers** (consultation; sustainability) — www.datacenterdynamics.com, 2026-12-10T16:54:14Z  
+  https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/
+  > Could cost economy billions, data center boss warns
+- **U.S. AI Data Center Buildout Hits the Brakes? Republican Senator Josh Hawley Plans Bill for One-Year Moratorium - BigGo Finance** (news; sustainability) — BigGo Finance, 2026-12-09T19:25:00Z  
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE1naF8wVlJ5YV9tTWZmSS1CMmw4cXRTWTZpb2oyUTJkMDJDSVY4MlppUmJXcDYtcFZVb1hoQVIyM3J4X1BxYVRobG00UW1US3ppWldXV0VyVk9KMkgyQTQ2VW5wd0FnWTlKdlcwOEVfX3NlQmw1MEE?oc=5
+  > U.S. AI Data Center Buildout Hits the Brakes? Republican Senator Josh Hawley Plans Bill for One-Year Moratorium BigGo Finance
+- **Hawley seeks to impose moratorium on U.S. data centers, NBC News reports - TipRanks** (news; sustainability) — TipRanks, 2026-12-09T17:55:40Z  
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxNOEpEM2oycG1pR3pncjl0cXNVZjBmM19LWnZncnVtU1haNXVVZkw1eXhqZS1NN2lYQkZfRm02Z3o0V280cnREaWtxQ1dyTXRrVW44bFZOSHdmWjd4WkJXN093Y2NDdEhlZHZuc0l4UVFBSkJnbTlNR0xvcmR2eTB2US1PcVYzQzZCcDhFbTRJNGpENGlHUVJSYngxWU5TTlliWmEwMjRHR0ZSZXFleXZFZk91d1dtN2ZvNXEzMA?oc=5
+  > Hawley seeks to impose moratorium on U.S. data centers, NBC News reports TipRanks
+- **Utah City Proposes Water and Energy Restrictions for Data Centers - Environmental Protection Online** (news; sustainability) — Environmental Protection Online, 2026-12-10T17:45:15Z  
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHhBLU1LODB4U21qZGJ6UnpJXy1NalduMHJpdVhsYVhsUFp5N3NGZV9jNGdnblA0RXJ3ejRnemtpX0w1Z1I4ZmZIcDZaeGFiUlhhcHZaOGpicVlNelhBSUVkQ0RrS3VmMHZTa1BjOTBRRm96eUlya0ltV3RYdVRiS003YS1IcTNmejZjeFpIU01wMHI4TzJKNEdHRkxIUGd4elJzZlMwd19oZw?oc=5
+  > Utah City Proposes Water and Energy Restrictions for Data Centers Environmental Protection Online
+- **Draft bill Ohio lawmakers are discussing would put limits on taxes paid by data centers - WVXU** (draft; general) — WVXU, 2026-12-10T20:40:00Z  
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcnFrV2pSZ1ltd2c5NGxldDgwaEVtMFdyUzZOT19leHB1RlZ5Q2hzLUZHejR0TG1vcWhnOG9nV29pZHpaZkJITEt2dTZBczJILVNpREFLdHhKUUdtUlgzTlN5bWxOc3Mwc1Jja21QNTFTYVRNbDBCQTA1S0x6cDJxYTJWczhrbk5GNkd3dmhRQ0xKNV9nOGVGcVcxcC1JeUdMdk1OTzlETkc2WGFGUVFkOWF5MS11X1hJZFJrb1hxSHkzX0NVclF3OA?oc=5
+  > Draft bill Ohio lawmakers are discussing would put limits on taxes paid by data centers WVXU
 
 ### India
 
-- **Policy Pathways: Interventions for balancing data centre expansion with sustainability - Indian Infrastructure Magazine** (news; sustainability) — Indian Infrastructure Magazine, 2026-12-07T04:55:52Z  
-  https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX2tPM1JMUjBiellHREtLOHdJejA3ODlKZ3ppNEZ0dkJBRWdaLUNqUGFHaWgxb1FHdEFOdkpGb0dLOVJ0cDZpZW1xcTY3SWdTd0ZyWWlOZkMtYmdkLVl1bFNET1pqOWdSeXdpa2VWb0JqZmY0NDF6VmZHWmZYcEpJZUN4WTIwMWtRZmxzYk9FMnJzV0xMV3BmUWtWb1BwRVY0bjc1OXMtSS1ZbU9BYUxyQkh0TTJReGNXRnRIcXJJakVKQTdKYVdMV01Oc2s0X2NoblplcU90WlRSU1lvdlE?oc=5
-  > Policy Pathways: Interventions for balancing data centre expansion with sustainability Indian Infrastructure Magazine
+- **Policy frameworks for Data Centres in India to protect the country's sovereign data - OpIndia** (news; general) — OpIndia, 2026-12-09T11:49:09Z  
+  https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVNaMlFOLWxTMVNNa0p3ZEI4QUtOdlR4WlprbGptdTRTSUprVC1NNWtSOE9WZ1RGTVUtVVdyRzF0RnByOGZfOGJ2eVJfalhMblE5Wk55TDlnY0VmREQ2d3RxcHFWZmg0aG80ckQ5ZGpTc0N5MDlqVXYyYXZvRmtKX0pwSzdPbGMyaG5tR2V4LUR5UEoyazVSeVJjN245SFZDNFE3M1VB?oc=5
+  > Policy frameworks for Data Centres in India to protect the country's sovereign data OpIndia
+- **Data Center Coalition Unveils Six Standards to Limit Strain on Power Grids and Water Systems - Wisevoter** (guidance; sustainability) — Wisevoter, 2026-12-09T07:24:00Z  
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxOX3dzUnBVbnFNczlUamluOHNWa1dkQ3ZSaUpRdGhqaG91cTM2ZUp2Z0g5SW5qckJ4T1hIbVhHSXU0VW5Vb3NQd3ZnWXRzNmFjX2llTzdRVGhMeHpURUl3ek9IcUNoaDg0UnlranVmUGl0eFZzUERkdmFWaVpPZmJ1a1I2eDBjS0hIT25lMWJ1VHFGdw?oc=5
+  > Data Center Coalition Unveils Six Standards to Limit Strain on Power Grids and Water Systems Wisevoter
+
+### Ireland
+
+- **Dublin Council Seeks 45-Day Data Center Moratorium - Patch** (news; sustainability) — Patch, 2026-11-27T08:00:00Z  
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVUxd1c5bUVreWtuMUEzTkgtRHdKZkhXTEEzeVNESjZyRDJ0aTI0RHN4amVpWGJoZmtjNWNOTEdJSEV4Y1NtRFNZTGcySnFIUkVZd0xjdzhuQXc5cnNNYVNqS2s0bVhKd2dIWE9wMHdPdnYzNW9WaTFjTEdjY2d2TGQzN3lDWVcxb1dkNm5jQQ?oc=5
+  > Dublin Council Seeks 45-Day Data Center Moratorium Patch
+- **Call for moratorium on new data centres as Waterford industry plans are appealed - Irish Independent** (news; sustainability) — Irish Independent, 2026-11-20T08:00:00Z  
+  https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTzhIZ1Z5cjJpa0ZSRTh5V1FMaWpDelltRjBicXpGN0hzaWdnem9zYWhMNl9zdEtjeE9aV19yUXp2b2JJQTZiRk44TmZMM2xfZHVNTUszYTFuRl8wTmVzdk9yMTNLWE12VHo4MHhwNTlfYUNiMTI4Vmg5cUhON096U1ZjTWNVU3EwZXVfbWxGZ2FDTjNpNDZHLTlkNnVRdVFfSk4wNVFDZXQtMzdtYXVkdVdRdnd2QXBmQUhVblQ0dVc5SV85aFBnUXBKX2NTYlBCSUxEXy0tMjQ?oc=5
+  > Call for moratorium on new data centres as Waterford industry plans are appealed Irish Independent
+
+### United Kingdom
+
+- **Scotland opens consultation on rules to limit large-scale data centers** (consultation; sustainability) — www.datacenterdynamics.com, 2026-12-10T16:54:14Z  
+  https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/
+  > Could cost economy billions, data center boss warns
+
+### European Union
+
+- **USA: Gesetzentwurf für Moratorium bei KI-Rechenzentren - KarloBag.eu** (draft; sustainability; original in de, untranslated) — KarloBag.eu, 2026-12-10T04:28:58Z  
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzBGbGZNZW1oeVlPRDVOUnRURmhfTkwyd19ERHFRVmkwYjNKeXpvNmNFX1BDNEdvM29RTG0tbWFBazlSeHlCSmNzWHdoM1pHQmloUGhXWGstRHZrQXVNTnZocUpjdUIyZlpYMkJMd2JQckZHMGJvWHlDdjhmRjhJLTB1eUdMQ3VyS2JySnRYUm0tWTNXMnNNVFFyVUZSb2FIRU5QcDdfXzlEZXlpOXZnWk82MWNKZ2FTZmc?oc=5
+  > USA: Gesetzentwurf für Moratorium bei KI-Rechenzentren KarloBag.eu
+
+### United Arab Emirates
+
+- **UAE announces major changes to data centre regulation, renames TDRA under new law - Gulf News** (news; general) — Gulf News, 2026-12-10T11:57:06Z  
+  https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlZsNGpFdmk3LXFsNGhPc2hEWkQxQXZQb2RLZFNkcE1TMDlpeEhGamFmd2hDWTgxRFJYdl9Ea194dkpvdTVPWGh1aEE3aTR5VmJsWF8taFlTNjNDajk4UDlCbmxfSXBvT2tPTGNtMGs2dTZSamdTWmRQZzU4QkpTeDZCMmN4Z01XbjN3a0FjS0RLZVRzZTNRemtBMXFqSXB2elQwelFWeEZNa3JKTHExaVF5VTB5eUkyWU1pQ2xLSdIBzwFBVV95cUxPUkVWcG1wX0Q3ODZjeEFqSkZYQTJZOE53bDg4MTlDdDRTR0FxSnlFU0xNV0NaRW9nWjVQeFBIXzljeTVnWTMwZkpaVm1SZy10WDA3dHoybWdfRU9SN1hRN01EbllDX3JUOXI5ZmhSaEM5cXBWVXZsUWRzZ3dKZTUxRFlTZUxfMFNhWksyTlB4Uk85ZWxWMTVaYlNuUm82b05yNWVyRlVPc0FZekhTM2FPWHpSQWx1NTJFdUZPNld1eU9jNGJHZldPSFBFS2c1MDQ?oc=5
+  > UAE announces major changes to data centre regulation, renames TDRA under new law Gulf News
 
 ### Vietnam
 
-- **La Thaïlande renforce sa réglementation sur les centres de données. - Vietnam.vn** (news; general; original in fr, untranslated) — Vietnam.vn, 2026-11-11T08:00:00Z  
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBtR1hkREpQVmg5WWY0M3o0ckVoa1p0ZU1IWWNPMUdoUEsyTmpmVmdxazd6cmtfczBHY2xfRGt0YVBKN2xFS1BzNk0zcFJ2RkJKZXlNZkZzT05oLUNyMGhMX1JsVEE2YnNYTm53RDl3OFNCckZaX0kyVVhWMmxnYW8?oc=5
-  > La Thaïlande renforce sa réglementation sur les centres de données. Vietnam.vn
+- **A number of data centers are seeking reimbursement for electricity bills they paid at high rates. - Vietnam.vn** (news; sustainability) — Vietnam.vn, 2026-12-10T09:33:47Z  
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxObjZ1eFk4UGlZMUxSUmRCcEZULXFieS1meGlNNHU2NTBwd0ZrY2R3b1BWOF8yeGtZcTlKWWFyRkJsMmJsZ3VkMUFqajhYdk5wR01yYVRDbWNyY2xkUG9DR0RXRGxpbmRaWTFDX0ZuYnNfTzhtNUZEaGhpMVpxYWtBSl8wckFjREdGbEdFb3BBQ1FSWXNvcVhjUw?oc=5
+  > A number of data centers are seeking reimbursement for electricity bills they paid at high rates. Vietnam.vn
+
+### Italy
+
+- **Alberto Nadal (PP) promete derogar "inmediatamente" el Real Decreto de centros de datos si gobierna Feijóo - Europa Press** (enacted; general; original in es, untranslated) — Europa Press, 2026-11-24T08:00:00Z  
+  https://news.google.com/rss/articles/CBMi6wFBVV95cUxPakNscjQzNi16YkpuM0ozdmpPZHhjTDRuMkY2eFQydGZBcXoyT2hJSWJ0VTE1VmJOaFo5d2xlbUlCZUFxc0FnVkdkaEpEWTFBSTg1UkJ2dFBrd0gzRkl0X0kyV1B0Z05pSWNQX0ZLMlZGdDhRc0VjSTNLZ2RjNXdReVU5M2VMTDNZOWVoSEZlZE1vRWU4T0tGTG95VUdxZmVfdFdRRHlkX2xnZzNDa3BPT3g3UGlkZ2MwNERpNEFXWWpnbGNxWXFUUFhLeUY4S3piQlRqY2pMZ29feVBicW1JTFZFT1djaldKSjBn?oc=5
+  > Alberto Nadal (PP) promete derogar "inmediatamente" el Real Decreto de centros de datos si gobierna Feijóo Europa Press
 
 ## Policy Insights
 
